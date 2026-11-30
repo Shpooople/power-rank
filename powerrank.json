@@ -357,6 +357,125 @@
     ],
     "WR":[
       {
+        "name":"Adonai Mitchell",
+        "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/11625.jpg",
+        "total_pts":51.9,
+        "games":7,
+        "ppg":7.4,
+        "week_log":[
+          {
+            "week":1,
+            "status":"gp",
+            "pts":7.5
+          },
+          {
+            "week":2,
+            "status":"gp",
+            "pts":9.3
+          },
+          {
+            "week":7,
+            "status":"gp",
+            "pts":0
+          },
+          {
+            "week":8,
+            "status":"gp",
+            "pts":23.7
+          },
+          {
+            "week":9,
+            "status":"gp",
+            "pts":0
+          },
+          {
+            "week":10,
+            "status":"gp",
+            "pts":7.4
+          },
+          {
+            "week":11,
+            "status":"gp",
+            "pts":4.0
+          }
+        ],
+        "targets":45,
+        "catches":21,
+        "yd":354,
+        "td":1,
+        "my_guy":false,
+        "my_guy_seasons":1,
+        "in_bank":false,
+        "in_strength":false
+      },
+      {
+        "name":"Brian Thomas Jr.",
+        "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/11631.jpg",
+        "total_pts":41.4,
+        "games":10,
+        "ppg":4.1,
+        "week_log":[
+          {
+            "week":1,
+            "status":"gp",
+            "pts":5.5
+          },
+          {
+            "week":2,
+            "status":"gp",
+            "pts":5.5
+          },
+          {
+            "week":3,
+            "status":"gp",
+            "pts":1.3
+          },
+          {
+            "week":4,
+            "status":"gp",
+            "pts":8.7
+          },
+          {
+            "week":5,
+            "status":"gp",
+            "pts":0
+          },
+          {
+            "week":6,
+            "status":"gp",
+            "pts":0
+          },
+          {
+            "week":8,
+            "status":"gp",
+            "pts":7.7
+          },
+          {
+            "week":9,
+            "status":"gp",
+            "pts":0
+          },
+          {
+            "week":10,
+            "status":"gp",
+            "pts":4.4
+          },
+          {
+            "week":11,
+            "status":"gp",
+            "pts":8.3
+          }
+        ],
+        "targets":29,
+        "catches":14,
+        "yd":164,
+        "td":3,
+        "my_guy":false,
+        "my_guy_seasons":1,
+        "in_bank":false,
+        "in_strength":false
+      },
+      {
         "name":"Omar Cooper Jr.",
         "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/13276.jpg",
         "total_pts":52.6,
@@ -749,78 +868,6 @@
         "my_guy_seasons":1,
         "in_bank":true,
         "in_strength":false
-      },
-      {
-        "name":"Mark Andrews",
-        "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/5012.jpg",
-        "total_pts":57.8,
-        "games":11,
-        "ppg":5.3,
-        "week_log":[
-          {
-            "week":1,
-            "status":"gp",
-            "pts":6.9
-          },
-          {
-            "week":2,
-            "status":"gp",
-            "pts":7.9
-          },
-          {
-            "week":3,
-            "status":"gp",
-            "pts":3.9
-          },
-          {
-            "week":4,
-            "status":"gp",
-            "pts":11.2
-          },
-          {
-            "week":5,
-            "status":"gp",
-            "pts":2.8
-          },
-          {
-            "week":6,
-            "status":"gp",
-            "pts":0.9
-          },
-          {
-            "week":7,
-            "status":"gp",
-            "pts":3.8
-          },
-          {
-            "week":8,
-            "status":"gp",
-            "pts":2.9
-          },
-          {
-            "week":9,
-            "status":"gp",
-            "pts":2.9
-          },
-          {
-            "week":10,
-            "status":"gp",
-            "pts":12.2
-          },
-          {
-            "week":11,
-            "status":"gp",
-            "pts":2.4
-          }
-        ],
-        "targets":54,
-        "catches":41,
-        "yd":333,
-        "td":1,
-        "my_guy":false,
-        "my_guy_seasons":2,
-        "in_bank":false,
-        "in_strength":false
       }
     ],
     "K":[
@@ -1117,7 +1164,7 @@
       "outcome":"Niederlage"
     },
     "THIS_WEEK_OPPONENT":"BurrowButker and the Boys",
-    "THIS_WEEK_WIN_PROB":58.7,
+    "THIS_WEEK_WIN_PROB":45.4,
     "POWER RANK":1,
     "Power Rank Score":2.33,
     "LAST_WEEK_POWER_RANK":2,
@@ -1280,7 +1327,7 @@
         },
         {
           "name":"Derrick Henry",
-          "points":452.5,
+          "points":462.4,
           "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/3198.jpg",
           "is_champion":true
         },
@@ -1379,7 +1426,7 @@
           },
           {
             "name":"Mark Andrews",
-            "points":118.0,
+            "points":121.2,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/5012.jpg",
             "is_champion":true
           }
@@ -1387,7 +1434,7 @@
         "RB":[
           {
             "name":"Derrick Henry",
-            "points":452.5,
+            "points":462.4,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/3198.jpg",
             "is_champion":true
           },
@@ -1461,11 +1508,11 @@
           }
         ]
       },
-      "waiver_moves":336,
+      "waiver_moves":338,
       "waiver_moves_by_season":[
         {
           "season":"2026",
-          "count":34
+          "count":36
         },
         {
           "season":"2025",
@@ -1571,7 +1618,7 @@
       "all_time_points_rank":2,
       "avg_placement_rank":1,
       "high_week_rank":8,
-      "low_week_rank":12,
+      "low_week_rank":7,
       "high_player_week_rank":8
     },
     "QUIZ_SCORES":[
@@ -2857,7 +2904,7 @@
       "outcome":"Sieg"
     },
     "THIS_WEEK_OPPONENT":"Two Daddies One Bride ",
-    "THIS_WEEK_WIN_PROB":37.0,
+    "THIS_WEEK_WIN_PROB":28.8,
     "POWER RANK":9,
     "Power Rank Score":8.38,
     "LAST_WEEK_POWER_RANK":8,
@@ -3006,9 +3053,9 @@
           "is_champion":true
         },
         {
-          "name":"Justin Herbert",
-          "points":392.7,
-          "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/6797.jpg",
+          "name":"Bo Nix",
+          "points":394.2,
+          "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/11563.jpg",
           "is_champion":false
         }
       ],
@@ -3027,9 +3074,9 @@
             "is_champion":false
           },
           {
-            "name":"Justin Herbert",
-            "points":392.7,
-            "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/6797.jpg",
+            "name":"Bo Nix",
+            "points":394.2,
+            "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/11563.jpg",
             "is_champion":false
           }
         ],
@@ -3146,7 +3193,7 @@
           },
           {
             "name":"Chris Olave",
-            "points":304.8,
+            "points":322.9,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/8144.jpg",
             "is_champion":false
           },
@@ -3276,7 +3323,7 @@
       "all_time_points_rank":9,
       "avg_placement_rank":5,
       "high_week_rank":3,
-      "low_week_rank":8,
+      "low_week_rank":3,
       "high_player_week_rank":9
     },
     "QUIZ_SCORES":[
@@ -4491,7 +4538,7 @@
       "outcome":"Sieg"
     },
     "THIS_WEEK_OPPONENT":"Robinson Corum Adventures",
-    "THIS_WEEK_WIN_PROB":63.0,
+    "THIS_WEEK_WIN_PROB":71.2,
     "POWER RANK":6,
     "Power Rank Score":4.7,
     "LAST_WEEK_POWER_RANK":6,
@@ -4654,9 +4701,9 @@
           "is_champion":false
         },
         {
-          "name":"Josh Allen",
-          "points":406.5,
-          "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/4984.jpg",
+          "name":"Trey McBride",
+          "points":421.1,
+          "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/8130.jpg",
           "is_champion":false
         }
       ],
@@ -4704,7 +4751,7 @@
         "DEF":[
           {
             "name":"Jacksonville Jaguars",
-            "points":194.5,
+            "points":200.5,
             "image_url":"https:\/\/sleepercdn.com\/images\/team_logos\/nfl\/jax.png",
             "is_champion":false
           },
@@ -4730,7 +4777,7 @@
           },
           {
             "name":"Trey McBride",
-            "points":404.7,
+            "points":421.1,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/8130.jpg",
             "is_champion":false
           },
@@ -4773,9 +4820,9 @@
             "is_champion":false
           },
           {
-            "name":"Jaylen Warren",
-            "points":196.7,
-            "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/8228.jpg",
+            "name":"Jonathan Taylor",
+            "points":198.8,
+            "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/6813.jpg",
             "is_champion":false
           }
         ],
@@ -4888,9 +4935,9 @@
         "week":15
       },
       "low_week":{
-        "points":43.49,
-        "season":"2026",
-        "week":12
+        "points":69.2,
+        "season":"2021",
+        "week":17
       },
       "high_player_week":{
         "points":53.73,
@@ -4905,9 +4952,9 @@
         "ties":0
       },
       "opfer":{
-        "name":"flashdw3",
-        "wins":3,
-        "losses":1,
+        "name":"Sternburg1000",
+        "wins":6,
+        "losses":2,
         "ties":0
       },
       "win_pct_rank":7,
@@ -4916,7 +4963,7 @@
       "all_time_points_rank":7,
       "avg_placement_rank":9,
       "high_week_rank":6,
-      "low_week_rank":7,
+      "low_week_rank":9,
       "high_player_week_rank":4
     },
     "QUIZ_SCORES":[
@@ -4962,7 +5009,7 @@
     "Week 9 Waiver":0,
     "Week 10 Waiver":0,
     "Week 11 Waiver":1,
-    "INJURY_COUNT":0,
+    "INJURY_COUNT":1,
     "DISPLAY_WEEK_LABEL":"Woche 11"
   },
   {
@@ -5550,6 +5597,58 @@
     ],
     "WR":[
       {
+        "name":"Marvin Harrison Jr.",
+        "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/11628.jpg",
+        "total_pts":32.0,
+        "games":7,
+        "ppg":4.6,
+        "week_log":[
+          {
+            "week":1,
+            "status":"gp",
+            "pts":3.8
+          },
+          {
+            "week":2,
+            "status":"gp",
+            "pts":0
+          },
+          {
+            "week":3,
+            "status":"gp",
+            "pts":5.5
+          },
+          {
+            "week":4,
+            "status":"gp",
+            "pts":7.7
+          },
+          {
+            "week":6,
+            "status":"gp",
+            "pts":4.9
+          },
+          {
+            "week":7,
+            "status":"gp",
+            "pts":7.1
+          },
+          {
+            "week":9,
+            "status":"gp",
+            "pts":3.0
+          }
+        ],
+        "targets":24,
+        "catches":11,
+        "yd":145,
+        "td":2,
+        "my_guy":false,
+        "my_guy_seasons":1,
+        "in_bank":false,
+        "in_strength":false
+      },
+      {
         "name":"Jordyn Tyson",
         "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/13281.jpg",
         "total_pts":18.0,
@@ -6110,7 +6209,7 @@
       "outcome":"Niederlage"
     },
     "THIS_WEEK_OPPONENT":"Chuba Chups",
-    "THIS_WEEK_WIN_PROB":80.5,
+    "THIS_WEEK_WIN_PROB":74.2,
     "POWER RANK":10,
     "Power Rank Score":10.05,
     "LAST_WEEK_POWER_RANK":11,
@@ -6235,7 +6334,7 @@
       "most_points":[
         {
           "name":"Alvin Kamara",
-          "points":632.8,
+          "points":634.8,
           "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/4035.jpg",
           "is_champion":false
         },
@@ -6253,7 +6352,7 @@
         },
         {
           "name":"Jaylen Warren",
-          "points":419.6,
+          "points":425.2,
           "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/8228.jpg",
           "is_champion":false
         },
@@ -6354,7 +6453,7 @@
         "RB":[
           {
             "name":"Alvin Kamara",
-            "points":632.8,
+            "points":634.8,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/4035.jpg",
             "is_champion":false
           },
@@ -6372,7 +6471,7 @@
           },
           {
             "name":"Jaylen Warren",
-            "points":419.6,
+            "points":425.2,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/8228.jpg",
             "is_champion":false
           },
@@ -6404,7 +6503,7 @@
           },
           {
             "name":"DK Metcalf",
-            "points":204.3,
+            "points":215.4,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/5846.jpg",
             "is_champion":false
           },
@@ -6428,11 +6527,11 @@
           }
         ]
       },
-      "waiver_moves":202,
+      "waiver_moves":203,
       "waiver_moves_by_season":[
         {
           "season":"2026",
-          "count":17
+          "count":18
         },
         {
           "season":"2025",
@@ -6498,9 +6597,9 @@
         "week":9
       },
       "low_week":{
-        "points":29.7,
-        "season":"2026",
-        "week":12
+        "points":79.29,
+        "season":"2023",
+        "week":6
       },
       "high_player_week":{
         "points":55.6,
@@ -6526,7 +6625,7 @@
       "all_time_points_rank":3,
       "avg_placement_rank":4,
       "high_week_rank":5,
-      "low_week_rank":3,
+      "low_week_rank":11,
       "high_player_week_rank":2
     },
     "QUIZ_SCORES":[
@@ -6568,7 +6667,7 @@
     "Week 9 Waiver":0,
     "Week 10 Waiver":3,
     "Week 11 Waiver":1,
-    "INJURY_COUNT":1,
+    "INJURY_COUNT":3,
     "DISPLAY_WEEK_LABEL":"Woche 11"
   },
   {
@@ -7714,7 +7813,7 @@
       "outcome":"Sieg"
     },
     "THIS_WEEK_OPPONENT":"Gonna be golden",
-    "THIS_WEEK_WIN_PROB":51.9,
+    "THIS_WEEK_WIN_PROB":42.3,
     "POWER RANK":5,
     "Power Rank Score":4.5,
     "LAST_WEEK_POWER_RANK":7,
@@ -7913,7 +8012,7 @@
           },
           {
             "name":"Cameron Dicker",
-            "points":97.7,
+            "points":101.7,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/8259.jpg",
             "is_champion":false
           },
@@ -8115,9 +8214,9 @@
         "week":5
       },
       "low_week":{
-        "points":59.71,
+        "points":71.63,
         "season":"2026",
-        "week":12
+        "week":6
       },
       "high_player_week":{
         "points":47.55,
@@ -8143,7 +8242,7 @@
       "all_time_points_rank":1,
       "avg_placement_rank":2,
       "high_week_rank":2,
-      "low_week_rank":9,
+      "low_week_rank":10,
       "high_player_week_rank":10
     },
     "QUIZ_SCORES":[
@@ -9460,7 +9559,7 @@
       "outcome":"Niederlage"
     },
     "THIS_WEEK_OPPONENT":"pk123",
-    "THIS_WEEK_WIN_PROB":48.1,
+    "THIS_WEEK_WIN_PROB":57.7,
     "POWER RANK":8,
     "Power Rank Score":7.7,
     "LAST_WEEK_POWER_RANK":5,
@@ -9470,7 +9569,7 @@
     "WR Strength Rank":6,
     "TE Strength Rank":1,
     "K Strength Rank":5,
-    "Bench Strength Rank":10,
+    "Bench Strength Rank":9,
     "TREND Rank":9,
     "Average Points Rank":7,
     "TEAM_STATS":{
@@ -9587,13 +9686,13 @@
         },
         {
           "name":"Jaylen Waddle",
-          "points":498.4,
+          "points":506.9,
           "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/7526.jpg",
           "is_champion":false
         },
         {
           "name":"Ja'Marr Chase",
-          "points":444.7,
+          "points":446.9,
           "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/7564.jpg",
           "is_champion":false
         },
@@ -9640,7 +9739,7 @@
           },
           {
             "name":"Spencer Shrader",
-            "points":100.5,
+            "points":116.6,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/12185.jpg",
             "is_champion":false
           },
@@ -9732,13 +9831,13 @@
         "WR":[
           {
             "name":"Jaylen Waddle",
-            "points":498.4,
+            "points":506.9,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/7526.jpg",
             "is_champion":false
           },
           {
             "name":"Ja'Marr Chase",
-            "points":444.7,
+            "points":446.9,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/7564.jpg",
             "is_champion":false
           },
@@ -9846,9 +9945,9 @@
         "week":4
       },
       "low_week":{
-        "points":31.99,
-        "season":"2026",
-        "week":12
+        "points":62.08,
+        "season":"2022",
+        "week":17
       },
       "high_player_week":{
         "points":50.85,
@@ -11157,7 +11256,7 @@
       "outcome":"Niederlage"
     },
     "THIS_WEEK_OPPONENT":"Love Hurts, Purdy Heals",
-    "THIS_WEEK_WIN_PROB":35.7,
+    "THIS_WEEK_WIN_PROB":43.6,
     "POWER RANK":12,
     "Power Rank Score":11.6,
     "LAST_WEEK_POWER_RANK":12,
@@ -11376,16 +11475,16 @@
             "is_champion":false
           },
           {
-            "name":"Minnesota Vikings",
-            "points":69.0,
-            "image_url":"https:\/\/sleepercdn.com\/images\/team_logos\/nfl\/min.png",
+            "name":"Cleveland Browns",
+            "points":74.0,
+            "image_url":"https:\/\/sleepercdn.com\/images\/team_logos\/nfl\/cle.png",
             "is_champion":false
           }
         ],
         "TE":[
           {
             "name":"Kyle Pitts Sr.",
-            "points":219.6,
+            "points":223.0,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/7553.jpg",
             "is_champion":false
           },
@@ -11417,7 +11516,7 @@
           },
           {
             "name":"Devin Singletary",
-            "points":289.7,
+            "points":292.8,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/6130.jpg",
             "is_champion":false
           },
@@ -11472,9 +11571,9 @@
             "is_champion":false
           },
           {
-            "name":"Wan'Dale Robinson",
-            "points":236.5,
-            "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/8126.jpg",
+            "name":"Jaxon Smith-Njigba",
+            "points":260.1,
+            "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/9488.jpg",
             "is_champion":false
           }
         ]
@@ -11545,9 +11644,9 @@
         "week":2
       },
       "low_week":{
-        "points":36.6,
-        "season":"2026",
-        "week":12
+        "points":50.27,
+        "season":"2023",
+        "week":15
       },
       "high_player_week":{
         "points":50.55,
@@ -11573,7 +11672,7 @@
       "all_time_points_rank":8,
       "avg_placement_rank":7,
       "high_week_rank":9,
-      "low_week_rank":5,
+      "low_week_rank":1,
       "high_player_week_rank":7
     },
     "QUIZ_SCORES":[
@@ -12736,7 +12835,7 @@
       "outcome":"Niederlage"
     },
     "THIS_WEEK_OPPONENT":"Schlemmerfilet Bortleaise",
-    "THIS_WEEK_WIN_PROB":41.3,
+    "THIS_WEEK_WIN_PROB":54.6,
     "POWER RANK":3,
     "Power Rank Score":3.85,
     "LAST_WEEK_POWER_RANK":3,
@@ -12876,15 +12975,15 @@
           "is_champion":false
         },
         {
-          "name":"Jalen Hurts",
-          "points":340.2,
-          "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/6904.jpg",
+          "name":"Joe Burrow",
+          "points":352.5,
+          "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/6770.jpg",
           "is_champion":false
         },
         {
-          "name":"Joe Burrow",
-          "points":330.2,
-          "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/6770.jpg",
+          "name":"Jalen Hurts",
+          "points":340.2,
+          "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/6904.jpg",
           "is_champion":false
         }
       ],
@@ -12897,15 +12996,15 @@
             "is_champion":false
           },
           {
-            "name":"Jalen Hurts",
-            "points":340.2,
-            "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/6904.jpg",
+            "name":"Joe Burrow",
+            "points":352.5,
+            "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/6770.jpg",
             "is_champion":false
           },
           {
-            "name":"Joe Burrow",
-            "points":330.2,
-            "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/6770.jpg",
+            "name":"Jalen Hurts",
+            "points":340.2,
+            "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/6904.jpg",
             "is_champion":false
           }
         ],
@@ -13088,9 +13187,9 @@
         "week":10
       },
       "low_week":{
-        "points":65.4,
+        "points":82.37,
         "season":"2026",
-        "week":12
+        "week":6
       },
       "high_player_week":{
         "points":54.18,
@@ -13116,7 +13215,7 @@
       "all_time_points_rank":11,
       "avg_placement_rank":3,
       "high_week_rank":10,
-      "low_week_rank":10,
+      "low_week_rank":12,
       "high_player_week_rank":3
     },
     "QUIZ_SCORES":[
@@ -13162,7 +13261,7 @@
     "Week 9 Waiver":2,
     "Week 10 Waiver":1,
     "Week 11 Waiver":0,
-    "INJURY_COUNT":3,
+    "INJURY_COUNT":4,
     "DISPLAY_WEEK_LABEL":"Woche 11"
   },
   {
@@ -14442,7 +14541,7 @@
       "outcome":"Sieg"
     },
     "THIS_WEEK_OPPONENT":"TrevorMutantNinjaTutens",
-    "THIS_WEEK_WIN_PROB":29.3,
+    "THIS_WEEK_WIN_PROB":40.2,
     "POWER RANK":7,
     "Power Rank Score":6.98,
     "LAST_WEEK_POWER_RANK":10,
@@ -14586,7 +14685,7 @@
         },
         {
           "name":"Malik Nabers",
-          "points":348.4,
+          "points":357.6,
           "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/11632.jpg",
           "is_champion":false
         },
@@ -14647,7 +14746,7 @@
           },
           {
             "name":"Pittsburgh Steelers",
-            "points":132.8,
+            "points":162.8,
             "image_url":"https:\/\/sleepercdn.com\/images\/team_logos\/nfl\/pit.png",
             "is_champion":false
           },
@@ -14693,7 +14792,7 @@
           },
           {
             "name":"Chase Brown",
-            "points":281.2,
+            "points":284.7,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/9224.jpg",
             "is_champion":false
           },
@@ -14719,7 +14818,7 @@
         "WR":[
           {
             "name":"Malik Nabers",
-            "points":348.4,
+            "points":357.6,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/11632.jpg",
             "is_champion":false
           },
@@ -14833,9 +14932,9 @@
         "week":5
       },
       "low_week":{
-        "points":65.67,
-        "season":"2026",
-        "week":12
+        "points":67.6,
+        "season":"2023",
+        "week":5
       },
       "high_player_week":{
         "points":55.9,
@@ -14861,7 +14960,7 @@
       "all_time_points_rank":6,
       "avg_placement_rank":10,
       "high_week_rank":4,
-      "low_week_rank":11,
+      "low_week_rank":8,
       "high_player_week_rank":1
     },
     "QUIZ_SCORES":[
@@ -16164,7 +16263,7 @@
       "outcome":"Niederlage"
     },
     "THIS_WEEK_OPPONENT":"𓇳𓋹𓎡𓅓𓂋",
-    "THIS_WEEK_WIN_PROB":19.5,
+    "THIS_WEEK_WIN_PROB":25.8,
     "POWER RANK":11,
     "Power Rank Score":10.25,
     "LAST_WEEK_POWER_RANK":9,
@@ -16174,7 +16273,7 @@
     "WR Strength Rank":9,
     "TE Strength Rank":10,
     "K Strength Rank":7,
-    "Bench Strength Rank":9,
+    "Bench Strength Rank":8,
     "TREND Rank":11,
     "Average Points Rank":11,
     "TEAM_STATS":{
@@ -16379,7 +16478,7 @@
           },
           {
             "name":"Seattle Seahawks",
-            "points":123.8,
+            "points":128.5,
             "image_url":"https:\/\/sleepercdn.com\/images\/team_logos\/nfl\/sea.png",
             "is_champion":true
           }
@@ -16551,9 +16650,9 @@
         "week":5
       },
       "low_week":{
-        "points":13.47,
-        "season":"2026",
-        "week":12
+        "points":63.19,
+        "season":"2024",
+        "week":7
       },
       "high_player_week":{
         "points":47.45,
@@ -16579,7 +16678,7 @@
       "all_time_points_rank":4,
       "avg_placement_rank":6,
       "high_week_rank":1,
-      "low_week_rank":2,
+      "low_week_rank":5,
       "high_player_week_rank":11
     },
     "QUIZ_SCORES":[
@@ -16621,7 +16720,7 @@
     "Week 9 Waiver":1,
     "Week 10 Waiver":4,
     "Week 11 Waiver":2,
-    "INJURY_COUNT":4,
+    "INJURY_COUNT":3,
     "DISPLAY_WEEK_LABEL":"Woche 11"
   },
   {
@@ -16646,7 +16745,7 @@
     "WR Strength Count":3,
     "TE Strength Count":1,
     "K Strength Count":1,
-    "Bench Strength":78,
+    "Bench Strength":68,
     "Bench Strength Count":3,
     "STARTER_POINTS_BY_POS":{
       "QB":{
@@ -16681,79 +16780,6 @@
       }
     },
     "QB":[
-      {
-        "name":"Kirk Cousins",
-        "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/1166.jpg",
-        "total_pts":205.1,
-        "games":11,
-        "ppg":18.6,
-        "week_log":[
-          {
-            "week":1,
-            "status":"gp",
-            "pts":15.8
-          },
-          {
-            "week":2,
-            "status":"gp",
-            "pts":21.22
-          },
-          {
-            "week":3,
-            "status":"gp",
-            "pts":22.22
-          },
-          {
-            "week":4,
-            "status":"gp",
-            "pts":23.6
-          },
-          {
-            "week":5,
-            "status":"gp",
-            "pts":13.72
-          },
-          {
-            "week":6,
-            "status":"gp",
-            "pts":19.52
-          },
-          {
-            "week":7,
-            "status":"gp",
-            "pts":20.4
-          },
-          {
-            "week":8,
-            "status":"gp",
-            "pts":28.18
-          },
-          {
-            "week":9,
-            "status":"gp",
-            "pts":15.64
-          },
-          {
-            "week":10,
-            "status":"gp",
-            "pts":16.38
-          },
-          {
-            "week":11,
-            "status":"gp",
-            "pts":8.4
-          }
-        ],
-        "comp":249,
-        "att":384,
-        "pass_yd":2782,
-        "rush_yd":18,
-        "td":24,
-        "my_guy":false,
-        "my_guy_seasons":1,
-        "in_bank":false,
-        "in_strength":false
-      },
       {
         "name":"Trevor Lawrence",
         "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/7523.jpg",
@@ -17071,68 +17097,6 @@
         "my_guy_seasons":1,
         "in_bank":false,
         "in_strength":true
-      },
-      {
-        "name":"Rachaad White",
-        "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/8136.jpg",
-        "total_pts":66.4,
-        "games":9,
-        "ppg":7.4,
-        "week_log":[
-          {
-            "week":1,
-            "status":"gp",
-            "pts":3.7
-          },
-          {
-            "week":2,
-            "status":"gp",
-            "pts":11.3
-          },
-          {
-            "week":3,
-            "status":"gp",
-            "pts":10.6
-          },
-          {
-            "week":5,
-            "status":"gp",
-            "pts":2.5
-          },
-          {
-            "week":6,
-            "status":"gp",
-            "pts":13.7
-          },
-          {
-            "week":8,
-            "status":"gp",
-            "pts":13.0
-          },
-          {
-            "week":9,
-            "status":"gp",
-            "pts":5.9
-          },
-          {
-            "week":10,
-            "status":"gp",
-            "pts":5.7
-          },
-          {
-            "week":11,
-            "status":"gp",
-            "pts":0
-          }
-        ],
-        "att":65,
-        "yd":275,
-        "ypc":4.2,
-        "td":3,
-        "my_guy":false,
-        "my_guy_seasons":1,
-        "in_bank":true,
-        "in_strength":false
       }
     ],
     "WR":[
@@ -17265,6 +17229,73 @@
         "catches":38,
         "yd":315,
         "td":1,
+        "my_guy":false,
+        "my_guy_seasons":1,
+        "in_bank":true,
+        "in_strength":false
+      },
+      {
+        "name":"Josh Cameron",
+        "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/13394.jpg",
+        "total_pts":48.9,
+        "games":10,
+        "ppg":4.9,
+        "week_log":[
+          {
+            "week":1,
+            "status":"gp",
+            "pts":9.0
+          },
+          {
+            "week":2,
+            "status":"gp",
+            "pts":0
+          },
+          {
+            "week":3,
+            "status":"gp",
+            "pts":7.7
+          },
+          {
+            "week":4,
+            "status":"gp",
+            "pts":5.2
+          },
+          {
+            "week":5,
+            "status":"gp",
+            "pts":5.8
+          },
+          {
+            "week":6,
+            "status":"gp",
+            "pts":0
+          },
+          {
+            "week":8,
+            "status":"gp",
+            "pts":0
+          },
+          {
+            "week":9,
+            "status":"gp",
+            "pts":1.1
+          },
+          {
+            "week":10,
+            "status":"gp",
+            "pts":14.2
+          },
+          {
+            "week":11,
+            "status":"gp",
+            "pts":5.9
+          }
+        ],
+        "targets":24,
+        "catches":15,
+        "yd":234,
+        "td":3,
         "my_guy":false,
         "my_guy_seasons":1,
         "in_bank":true,
@@ -17841,7 +17872,7 @@
       "outcome":"Sieg"
     },
     "THIS_WEEK_OPPONENT":"Berlindianapolis Colts",
-    "THIS_WEEK_WIN_PROB":70.7,
+    "THIS_WEEK_WIN_PROB":59.8,
     "POWER RANK":2,
     "Power Rank Score":3.72,
     "LAST_WEEK_POWER_RANK":1,
@@ -17851,7 +17882,7 @@
     "WR Strength Rank":8,
     "TE Strength Rank":3,
     "K Strength Rank":4,
-    "Bench Strength Rank":8,
+    "Bench Strength Rank":10,
     "TREND Rank":7,
     "Average Points Rank":1,
     "TEAM_STATS":{
@@ -17875,9 +17906,9 @@
     "BADGES":[
       {
         "icon":"homer",
-        "label":"MIN-Homer",
-        "description":"3 Spieler von MIN im Kader - eindeutig ein Fan.",
-        "image_url":"https:\/\/sleepercdn.com\/images\/team_logos\/nfl\/min.png"
+        "label":"JAX-Homer",
+        "description":"3 Spieler von JAX im Kader - eindeutig ein Fan.",
+        "image_url":"https:\/\/sleepercdn.com\/images\/team_logos\/nfl\/jax.png"
       },
       {
         "icon":"dragon",
@@ -17993,7 +18024,7 @@
         },
         {
           "name":"Trevor Lawrence",
-          "points":273.5,
+          "points":291.2,
           "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/7523.jpg",
           "is_champion":false
         }
@@ -18014,7 +18045,7 @@
           },
           {
             "name":"Trevor Lawrence",
-            "points":273.5,
+            "points":291.2,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/7523.jpg",
             "is_champion":false
           }
@@ -18028,7 +18059,7 @@
           },
           {
             "name":"Will Reichard",
-            "points":123.5,
+            "points":127.5,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/11792.jpg",
             "is_champion":false
           },
@@ -18054,7 +18085,7 @@
           },
           {
             "name":"Houston Texans",
-            "points":95.5,
+            "points":98.2,
             "image_url":"https:\/\/sleepercdn.com\/images\/team_logos\/nfl\/hou.png",
             "is_champion":false
           }
@@ -18156,11 +18187,11 @@
           }
         ]
       },
-      "waiver_moves":126,
+      "waiver_moves":127,
       "waiver_moves_by_season":[
         {
           "season":"2026",
-          "count":23
+          "count":24
         },
         {
           "season":"2025",
@@ -18214,9 +18245,9 @@
         "week":10
       },
       "low_week":{
-        "points":7.2,
-        "season":"2026",
-        "week":12
+        "points":64.9,
+        "season":"2023",
+        "week":9
       },
       "high_player_week":{
         "points":45.3,
@@ -18242,7 +18273,7 @@
       "all_time_points_rank":10,
       "avg_placement_rank":11,
       "high_week_rank":11,
-      "low_week_rank":1,
+      "low_week_rank":6,
       "high_player_week_rank":12
     },
     "QUIZ_SCORES":[
@@ -18284,7 +18315,7 @@
     "Week 9 Waiver":4,
     "Week 10 Waiver":3,
     "Week 11 Waiver":1,
-    "INJURY_COUNT":4,
+    "INJURY_COUNT":3,
     "DISPLAY_WEEK_LABEL":"Woche 11"
   },
   {
@@ -19426,7 +19457,7 @@
       "outcome":"Sieg"
     },
     "THIS_WEEK_OPPONENT":"Pandan Buns",
-    "THIS_WEEK_WIN_PROB":64.3,
+    "THIS_WEEK_WIN_PROB":56.4,
     "POWER RANK":4,
     "Power Rank Score":3.95,
     "LAST_WEEK_POWER_RANK":4,
@@ -19649,13 +19680,13 @@
           },
           {
             "name":"George Kittle",
-            "points":127.6,
+            "points":140.3,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/4217.jpg",
             "is_champion":false
           },
           {
             "name":"T.J. Hockenson",
-            "points":121.4,
+            "points":138.0,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/5844.jpg",
             "is_champion":false
           }
@@ -19692,9 +19723,9 @@
             "is_champion":false
           },
           {
-            "name":"Austin Ekeler",
-            "points":114.3,
-            "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/4663.jpg",
+            "name":"Aaron Jones Sr.",
+            "points":115.4,
+            "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/4199.jpg",
             "is_champion":false
           }
         ],
@@ -19724,15 +19755,15 @@
             "is_champion":false
           },
           {
-            "name":"Khalil Shakir",
-            "points":136.4,
-            "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/8134.jpg",
+            "name":"Drake London",
+            "points":136.8,
+            "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/8112.jpg",
             "is_champion":false
           },
           {
-            "name":"Michael Pittman Jr.",
-            "points":128.3,
-            "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/6819.jpg",
+            "name":"Khalil Shakir",
+            "points":136.4,
+            "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/8134.jpg",
             "is_champion":false
           }
         ]
@@ -19772,9 +19803,9 @@
         "week":7
       },
       "low_week":{
-        "points":38.75,
-        "season":"2026",
-        "week":12
+        "points":55.77,
+        "season":"2025",
+        "week":17
       },
       "high_player_week":{
         "points":51.9,
@@ -19800,7 +19831,7 @@
       "all_time_points_rank":12,
       "avg_placement_rank":12,
       "high_week_rank":12,
-      "low_week_rank":6,
+      "low_week_rank":2,
       "high_player_week_rank":5
     },
     "QUIZ_SCORES":[
@@ -19842,7 +19873,7 @@
     "Week 9 Waiver":1,
     "Week 10 Waiver":1,
     "Week 11 Waiver":2,
-    "INJURY_COUNT":1,
+    "INJURY_COUNT":3,
     "DISPLAY_WEEK_LABEL":"Woche 11"
   }
 ]
