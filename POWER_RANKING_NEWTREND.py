@@ -577,6 +577,7 @@ legacy_points_by_season = {}   # owner_id -> {season_label: points_for}
 legacy_player_weeks = {}   # (owner_id, pid) -> Gesamtwochen im Roster (alle Saisons)
 legacy_player_points = {}  # (owner_id, pid) -> Gesamtpunkte, die der Spieler FÜR dieses Team gemacht hat
 legacy_season_rosters = {}  # owner_id -> {season_label: {pid, pid, ...}} - für Championship-Ringe
+legacy_starter_weeks = {}   # owner_id -> {season_label: Anzahl gespielter Wochen} (für den Durchschnitt)
 legacy_starter_pos = {}     # owner_id -> {season_label: {pos: Starter-Punkte}} (nur Startaufstellung, ohne Bank)
 legacy_high_score = {}     # owner_id -> (points, season, week)
 legacy_low_score = {}      # owner_id -> (points, season, week)
@@ -666,6 +667,9 @@ for s_league_id in season_league_ids:
 
             ppw_for_points = m.get('players_points', {}) or {}
             # NEU: Starter-Punkte pro Position (nur Startaufstellung) pro Owner und Saison
+            if (m.get('points') or 0) > 0:  # nur echte, gespielte Wochen zählen für den Durchschnitt
+                _wk_counts = legacy_starter_weeks.setdefault(owner_id, {})
+                _wk_counts[season_label] = _wk_counts.get(season_label, 0) + 1
             for _spid in (m.get('starters') or []):
                 if not _spid or _spid == '0':
                     continue
@@ -2040,20 +2044,25 @@ _all_seasons = sorted({sl for per in legacy_starter_pos.values() for sl in per},
 _leg_totals = {}  # owner_id -> {key: {pos: pts}}, key = Saison-Label oder "all"
 for _owner, _per in legacy_starter_pos.items():
     _tot = {pos: sum(per_s.get(pos, 0) for per_s in _per.values()) for pos in _LEG_POS}
-    _leg_totals[_owner] = {**_per, "all": _tot}
+    # "avg" = durchschnittliche Starter-Punkte PRO SPIELWOCHE (alle Saisons) -
+    # fair für Teams mit unterschiedlich vielen Saisons und für die laufende,
+    # noch unvollständige Saison.
+    _weeks_total = sum(legacy_starter_weeks.get(_owner, {}).values())
+    _avg = {pos: (_tot[pos] / _weeks_total if _weeks_total else 0) for pos in _LEG_POS}
+    _leg_totals[_owner] = {**_per, "all": _tot, "avg": _avg}
 for _i, _team in enumerate(rosters):
     _mine = _leg_totals.get(_team['owner_id'])
     if not _mine:
         continue
     _out = {}
-    for _key in ["all"] + _all_seasons:
+    for _key in ["avg", "all"] + _all_seasons:
         if _key not in _mine:
             continue
         _out[_key] = {}
         for _pos in _LEG_POS:
             _vals = sorted((v[_key][_pos] for v in _leg_totals.values() if _key in v), reverse=True)
             _out[_key][_pos] = {"pts": round(_mine[_key][_pos], 1), "rank": _vals.index(_mine[_key][_pos]) + 1}
-    legacy_list[_i]["starter_points_by_position"] = {"seasons": [k for k in _out if k != "all"], "data": _out}
+    legacy_list[_i]["starter_points_by_position"] = {"seasons": [k for k in _out if k not in ("all", "avg")], "data": _out}
 
 df['LEGACY_STATS'] = legacy_list
 
