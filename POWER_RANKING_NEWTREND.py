@@ -552,11 +552,13 @@ def fetch_json_safe(url):
 
 season_league_ids = []
 season_labels = {}  # league_id (dieser Saison) -> Saison-Label, z.B. "2025"
+season_playoff_start = {}  # league_id -> erste Playoff-Woche (settings.playoff_week_start)
 _walk_id = league_id
 _walk_info = fetch_json_safe(f"https://api.sleeper.app/v1/league/{_walk_id}")
 while _walk_id:
     season_league_ids.append(_walk_id)
     season_labels[_walk_id] = _walk_info.get("season") if _walk_info else None
+    season_playoff_start[_walk_id] = ((_walk_info or {}).get("settings", {}) or {}).get("playoff_week_start") or 15
     _prev = _walk_info.get("previous_league_id") if _walk_info else None
     if not _prev:
         break
@@ -655,6 +657,19 @@ for s_league_id in season_league_ids:
                     (season_label, max_place_this_season + 1 + offset)
                 )
 
+    # NEU: Playoff-Teilnahme (Roster, Woche) aus dem Winners-Bracket, damit die
+    # Legacy-Positionsstärke Regular Season und Playoffs trennen kann. Teams,
+    # die nicht im Bracket stehen, zählen in Playoff-Wochen weder zu "Playoffs"
+    # noch zur Regular Season.
+    _po_start = season_playoff_start.get(s_league_id) or 15
+    _po_rounds = set()
+    _po_bracket = fetch_json_safe(f"https://api.sleeper.app/v1/league/{s_league_id}/winners_bracket")
+    for _bm in (_po_bracket if isinstance(_po_bracket, list) else []):
+        _bwk = _po_start + ((_bm.get('r') or 1) - 1)
+        for _rid in (_bm.get('t1'), _bm.get('t2'), _bm.get('w'), _bm.get('l')):
+            if isinstance(_rid, int):
+                _po_rounds.add((_rid, _bwk))
+
     weeks_on_roster = {}  # (owner_id, player_id) -> Anzahl Wochen DIESE Saison
     for wk in range(1, 18):  # großzügig; nicht existierende Wochen liefern einfach leer
         s_matchups = fetch_json_safe(f"https://api.sleeper.app/v1/league/{s_league_id}/matchups/{wk}")
@@ -666,19 +681,21 @@ for s_league_id in season_league_ids:
                 continue
 
             ppw_for_points = m.get('players_points', {}) or {}
-            # NEU: Starter-Punkte pro Position (nur Startaufstellung) pro Owner und Saison
-            if (m.get('points') or 0) > 0:  # nur echte, gespielte Wochen zählen für den Durchschnitt
-                _wk_counts = legacy_starter_weeks.setdefault(owner_id, {})
-                _wk_counts[season_label] = _wk_counts.get(season_label, 0) + 1
-            for _spid in (m.get('starters') or []):
-                if not _spid or _spid == '0':
-                    continue
-                _spos = players.get(_spid, {}).get('position')
-                if _spos in ("QB", "RB", "WR", "TE", "K", "DEF"):
-                    _season_pos = legacy_starter_pos.setdefault(owner_id, {}).setdefault(
-                        season_label, {"QB": 0.0, "RB": 0.0, "WR": 0.0, "TE": 0.0, "K": 0.0, "DEF": 0.0}
-                    )
-                    _season_pos[_spos] += ppw_for_points.get(_spid, 0) or 0
+            # NEU: Starter-Punkte pro Position (nur Startaufstellung) pro Owner, Saison
+            # und Phase ("reg" = Regular Season, "po" = Playoffs)
+            _phase = 'reg' if wk < _po_start else ('po' if (m.get('roster_id'), wk) in _po_rounds else None)
+            if _phase and (m.get('points') or 0) > 0:  # nur echte, gespielte Wochen
+                _wk_counts = legacy_starter_weeks.setdefault(owner_id, {}).setdefault(season_label, {})
+                _wk_counts[_phase] = _wk_counts.get(_phase, 0) + 1
+                for _spid in (m.get('starters') or []):
+                    if not _spid or _spid == '0':
+                        continue
+                    _spos = players.get(_spid, {}).get('position')
+                    if _spos in ("QB", "RB", "WR", "TE", "K", "DEF"):
+                        _season_pos = legacy_starter_pos.setdefault(owner_id, {}).setdefault(season_label, {}).setdefault(
+                            _phase, {"QB": 0.0, "RB": 0.0, "WR": 0.0, "TE": 0.0, "K": 0.0, "DEF": 0.0}
+                        )
+                        _season_pos[_spos] += ppw_for_points.get(_spid, 0) or 0
             for pid in (m.get('players') or []):
                 key = (owner_id, pid)
                 weeks_on_roster[key] = weeks_on_roster.get(key, 0) + 1
@@ -2036,33 +2053,58 @@ add_nested_rank("high_week", "points", "high_week_rank", ascending=False)
 add_nested_rank("low_week", "points", "low_week_rank", ascending=True)
 add_nested_rank("high_player_week", "points", "high_player_week_rank", ascending=False)
 
-# NEU: Legacy-Positionsstärke - Starter-Punkte pro Position, je Saison und
-# "all" (alle Saisons zusammen), jeweils mit Liga-Rang (1 = meiste Punkte).
-# Frontend: Balkendiagramm mit Dropdown "Alle / 2021 / 2022 / ...".
+# NEU: Legacy-Positionsstärke - Starter-Punkte pro Position, je Phase
+# ("both" = alles, "reg" = Regular Season, "po" = Playoffs) und darin je Saison,
+# "all" (alle Saisons) und "avg" (Ø pro Spielwoche, alle Saisons), jeweils mit
+# Liga-Rang (1 = meiste Punkte). Frontend: Balkendiagramm mit Buttons.
 _LEG_POS = ["QB", "RB", "WR", "TE", "K", "DEF"]
-_all_seasons = sorted({sl for per in legacy_starter_pos.values() for sl in per}, reverse=True)
-_leg_totals = {}  # owner_id -> {key: {pos: pts}}, key = Saison-Label oder "all"
-for _owner, _per in legacy_starter_pos.items():
-    _tot = {pos: sum(per_s.get(pos, 0) for per_s in _per.values()) for pos in _LEG_POS}
-    # "avg" = durchschnittliche Starter-Punkte PRO SPIELWOCHE (alle Saisons) -
-    # fair für Teams mit unterschiedlich vielen Saisons und für die laufende,
-    # noch unvollständige Saison.
-    _weeks_total = sum(legacy_starter_weeks.get(_owner, {}).values())
-    _avg = {pos: (_tot[pos] / _weeks_total if _weeks_total else 0) for pos in _LEG_POS}
-    _leg_totals[_owner] = {**_per, "all": _tot, "avg": _avg}
-for _i, _team in enumerate(rosters):
-    _mine = _leg_totals.get(_team['owner_id'])
-    if not _mine:
-        continue
-    _out = {}
-    for _key in ["avg", "all"] + _all_seasons:
-        if _key not in _mine:
+_LEG_PHASE_PARTS = {"both": ("reg", "po"), "reg": ("reg",), "po": ("po",)}
+
+def _legacy_phase_totals(owner, parts):
+    """Saison -> {pos: Punkte} plus 'all' und 'avg' für einen Owner, nur über die gewünschten Phasen."""
+    per_season, weeks_total = {}, 0
+    for sl, phases in legacy_starter_pos.get(owner, {}).items():
+        used = [ph for ph in parts if ph in phases]
+        if not used:
             continue
-        _out[_key] = {}
-        for _pos in _LEG_POS:
-            _vals = sorted((v[_key][_pos] for v in _leg_totals.values() if _key in v), reverse=True)
-            _out[_key][_pos] = {"pts": round(_mine[_key][_pos], 1), "rank": _vals.index(_mine[_key][_pos]) + 1}
-    legacy_list[_i]["starter_points_by_position"] = {"seasons": [k for k in _out if k not in ("all", "avg")], "data": _out}
+        per_season[sl] = {pos: sum(phases[ph][pos] for ph in used) for pos in _LEG_POS}
+        weeks_total += sum(legacy_starter_weeks.get(owner, {}).get(sl, {}).get(ph, 0) for ph in used)
+    if not per_season:
+        return {}
+    tot = {pos: sum(v[pos] for v in per_season.values()) for pos in _LEG_POS}
+    avg = {pos: (tot[pos] / weeks_total if weeks_total else 0) for pos in _LEG_POS}
+    return {**per_season, "all": tot, "avg": avg}
+
+_leg_phase_info = {_ph: {} for _ph in _LEG_PHASE_PARTS}  # phase -> owner -> Totals
+for _owner in legacy_starter_pos:
+    for _ph, _parts in _LEG_PHASE_PARTS.items():
+        _t = _legacy_phase_totals(_owner, _parts)
+        if _t:
+            _leg_phase_info[_ph][_owner] = _t
+
+for _i, _team in enumerate(rosters):
+    _phases_out = {}
+    for _ph in _LEG_PHASE_PARTS:
+        _mine = _leg_phase_info[_ph].get(_team['owner_id'])
+        if not _mine:
+            continue
+        _seasons = sorted((k for k in _mine if k not in ("all", "avg")), reverse=True)
+        _out = {}
+        for _key in ["avg", "all"] + _seasons:
+            _out[_key] = {}
+            for _pos in _LEG_POS:
+                _vals = sorted((v[_key][_pos] for v in _leg_phase_info[_ph].values() if _key in v), reverse=True)
+                # "norm": 0-100 relativ zum besten Team der Liga auf dieser Position (Phase/Saison),
+                # damit jede Position ihre eigene Skala hat und die Balken vergleichbar sind.
+                _best = _vals[0] if _vals else 0
+                _out[_key][_pos] = {
+                    "pts": round(_mine[_key][_pos], 1),
+                    "rank": _vals.index(_mine[_key][_pos]) + 1,
+                    "norm": round(_mine[_key][_pos] / _best * 100) if _best > 0 else 0,
+                }
+        _phases_out[_ph] = {"seasons": _seasons, "data": _out}
+    if _phases_out:
+        legacy_list[_i]["starter_points_by_position"] = {"phases": _phases_out}
 
 df['LEGACY_STATS'] = legacy_list
 
