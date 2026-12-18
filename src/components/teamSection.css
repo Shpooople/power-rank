@@ -968,3 +968,54 @@
   box-sizing: border-box;
   margin: 0 auto;
 }
+
+/* NEU: Legacy-Positionsstärke - Balkendiagramm in voller Breite am Ende der Legacy-Stats */
+.legacy-position-chart {
+  width: 100%;
+  margin-top: 16px;
+  box-sizing: border-box;
+}
+
+.legacy-position-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.legacy-position-btn {
+  font-family: 'Roboto Condensed', Roboto, sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 6px 14px;
+  background-color: var(--color-surface-alt);
+  border: 1px solid var(--color-border);
+  border-radius: 16px;
+  color: var(--color-text-muted);
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.legacy-position-btn:hover {
+  border-color: var(--color-accent);
+  color: var(--color-text);
+}
+
+.legacy-position-btn.active {
+  background-color: var(--color-accent);
+  border-color: var(--color-accent);
+  color: #12202E;
+}
+
+.legacy-position-note {
+  margin: 0 0 8px 0;
+  font-size: 12px;
+  font-style: italic;
+  color: var(--color-text-muted);
+}
+
+.legacy-position-plot {
+  width: 100%;
+  height: 320px;
+  touch-action: pan-y;
+}
