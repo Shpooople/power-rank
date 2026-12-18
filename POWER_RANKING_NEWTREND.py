@@ -577,6 +577,7 @@ legacy_points_by_season = {}   # owner_id -> {season_label: points_for}
 legacy_player_weeks = {}   # (owner_id, pid) -> Gesamtwochen im Roster (alle Saisons)
 legacy_player_points = {}  # (owner_id, pid) -> Gesamtpunkte, die der Spieler FÜR dieses Team gemacht hat
 legacy_season_rosters = {}  # owner_id -> {season_label: {pid, pid, ...}} - für Championship-Ringe
+legacy_starter_pos = {}     # owner_id -> {season_label: {pos: Starter-Punkte}} (nur Startaufstellung, ohne Bank)
 legacy_high_score = {}     # owner_id -> (points, season, week)
 legacy_low_score = {}      # owner_id -> (points, season, week)
 legacy_high_player_score = {}  # owner_id -> (points, player_name, season, week)
@@ -664,6 +665,16 @@ for s_league_id in season_league_ids:
                 continue
 
             ppw_for_points = m.get('players_points', {}) or {}
+            # NEU: Starter-Punkte pro Position (nur Startaufstellung) pro Owner und Saison
+            for _spid in (m.get('starters') or []):
+                if not _spid or _spid == '0':
+                    continue
+                _spos = players.get(_spid, {}).get('position')
+                if _spos in ("QB", "RB", "WR", "TE", "K", "DEF"):
+                    _season_pos = legacy_starter_pos.setdefault(owner_id, {}).setdefault(
+                        season_label, {"QB": 0.0, "RB": 0.0, "WR": 0.0, "TE": 0.0, "K": 0.0, "DEF": 0.0}
+                    )
+                    _season_pos[_spos] += ppw_for_points.get(_spid, 0) or 0
             for pid in (m.get('players') or []):
                 key = (owner_id, pid)
                 weeks_on_roster[key] = weeks_on_roster.get(key, 0) + 1
@@ -2020,6 +2031,29 @@ add_rank("avg_placement", ascending=True)  # niedrigere Zahl = bessere Platzieru
 add_nested_rank("high_week", "points", "high_week_rank", ascending=False)
 add_nested_rank("low_week", "points", "low_week_rank", ascending=True)
 add_nested_rank("high_player_week", "points", "high_player_week_rank", ascending=False)
+
+# NEU: Legacy-Positionsstärke - Starter-Punkte pro Position, je Saison und
+# "all" (alle Saisons zusammen), jeweils mit Liga-Rang (1 = meiste Punkte).
+# Frontend: Balkendiagramm mit Dropdown "Alle / 2021 / 2022 / ...".
+_LEG_POS = ["QB", "RB", "WR", "TE", "K", "DEF"]
+_all_seasons = sorted({sl for per in legacy_starter_pos.values() for sl in per}, reverse=True)
+_leg_totals = {}  # owner_id -> {key: {pos: pts}}, key = Saison-Label oder "all"
+for _owner, _per in legacy_starter_pos.items():
+    _tot = {pos: sum(per_s.get(pos, 0) for per_s in _per.values()) for pos in _LEG_POS}
+    _leg_totals[_owner] = {**_per, "all": _tot}
+for _i, _team in enumerate(rosters):
+    _mine = _leg_totals.get(_team['owner_id'])
+    if not _mine:
+        continue
+    _out = {}
+    for _key in ["all"] + _all_seasons:
+        if _key not in _mine:
+            continue
+        _out[_key] = {}
+        for _pos in _LEG_POS:
+            _vals = sorted((v[_key][_pos] for v in _leg_totals.values() if _key in v), reverse=True)
+            _out[_key][_pos] = {"pts": round(_mine[_key][_pos], 1), "rank": _vals.index(_mine[_key][_pos]) + 1}
+    legacy_list[_i]["starter_points_by_position"] = {"seasons": [k for k in _out if k != "all"], "data": _out}
 
 df['LEGACY_STATS'] = legacy_list
 
