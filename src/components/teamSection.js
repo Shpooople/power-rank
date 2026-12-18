@@ -39,28 +39,32 @@ const RankChip = ({ rank }) => {
 // all-time oder je Saison) mit Dropdown. Farbe + Zahl im Balken = Liga-Rang.
 const LEGACY_POSITIONS = ['QB', 'RB', 'WR', 'TE', 'K', 'DEF'];
 const LegacyPositionChart = ({ info }) => {
-  const [selected, setSelected] = useState('all');
-  const options = ['all', ...(info?.seasons || [])];
-  const current = info?.data?.[selected] || info?.data?.all;
+  const [selected, setSelected] = useState('avg');
+  const options = ['avg', 'all', ...(info?.seasons || [])];
+  const optionLabel = (o) => (o === 'avg' ? 'Avg.' : o === 'all' ? 'Alle' : o);
+  const current = info?.data?.[selected] || info?.data?.avg || info?.data?.all;
   if (!current) return null;
   const values = LEGACY_POSITIONS.map((pos) => current[pos]?.pts ?? 0);
   const ranks = LEGACY_POSITIONS.map((pos) => current[pos]?.rank);
   const barColors = ranks.map((r) => (r != null ? colorForRank(r) : '#8FA3B8'));
   return (
     <div className="legacy-position-chart">
-      <div className="legacy-position-header">
-        <h4 className="legacy-section-title">Punkte pro Position (Starter)</h4>
-        <select
-          className="legacy-position-select"
-          value={selected}
-          onChange={(e) => setSelected(e.target.value)}
-          aria-label="Saison auswählen"
-        >
-          {options.map((o) => (
-            <option key={o} value={o}>{o === 'all' ? 'Alle' : o}</option>
-          ))}
-        </select>
+      <h4 className="legacy-section-title">Punkte pro Position (Starter)</h4>
+      <div className="legacy-position-buttons">
+        {options.map((o) => (
+          <button
+            type="button"
+            key={o}
+            className={`legacy-position-btn${selected === o ? ' active' : ''}`}
+            onClick={() => setSelected(o)}
+          >
+            {optionLabel(o)}
+          </button>
+        ))}
       </div>
+      {selected === 'avg' && (
+        <p className="legacy-position-note">Durchschnittliche Starter-Punkte pro Spielwoche, alle Saisons.</p>
+      )}
       <div className="legacy-position-plot">
         <Plot
           useResizeHandler={true}
@@ -83,6 +87,7 @@ const LegacyPositionChart = ({ info }) => {
             paper_bgcolor: 'transparent',
             plot_bgcolor: 'transparent',
             dragmode: false,
+            barcornerradius: 6,
             hovermode: 'closest',
             hoverlabel: {
               bgcolor: CHART_COLORS.surface,
@@ -805,6 +810,7 @@ const TeamSection = ({ team, anchorId }) => {
                 paper_bgcolor: 'transparent',
                 plot_bgcolor: 'transparent',
                 dragmode: false,
+                barcornerradius: 6,
                 barmode: 'overlay',
                 transition: { duration: 800, easing: 'cubic-in-out' },
                 hovermode: 'closest',
