@@ -35,6 +35,81 @@ const RankChip = ({ rank }) => {
   );
 };
 
+// NEU: Legacy-Positionsstärke - Balkendiagramm (Starter-Punkte pro Position,
+// all-time oder je Saison) mit Dropdown. Farbe + Zahl im Balken = Liga-Rang.
+const LEGACY_POSITIONS = ['QB', 'RB', 'WR', 'TE', 'K', 'DEF'];
+const LegacyPositionChart = ({ info }) => {
+  const [selected, setSelected] = useState('all');
+  const options = ['all', ...(info?.seasons || [])];
+  const current = info?.data?.[selected] || info?.data?.all;
+  if (!current) return null;
+  const values = LEGACY_POSITIONS.map((pos) => current[pos]?.pts ?? 0);
+  const ranks = LEGACY_POSITIONS.map((pos) => current[pos]?.rank);
+  const barColors = ranks.map((r) => (r != null ? colorForRank(r) : '#8FA3B8'));
+  return (
+    <div className="legacy-position-chart">
+      <div className="legacy-position-header">
+        <h4 className="legacy-section-title">Punkte pro Position (Starter)</h4>
+        <select
+          className="legacy-position-select"
+          value={selected}
+          onChange={(e) => setSelected(e.target.value)}
+          aria-label="Saison auswählen"
+        >
+          {options.map((o) => (
+            <option key={o} value={o}>{o === 'all' ? 'Alle' : o}</option>
+          ))}
+        </select>
+      </div>
+      <div className="legacy-position-plot">
+        <Plot
+          useResizeHandler={true}
+          style={{ width: '100%', height: '100%' }}
+          data={[
+            {
+              type: 'bar',
+              x: LEGACY_POSITIONS,
+              y: values,
+              customdata: ranks,
+              text: ranks.map((r) => (r != null ? `<b>${r}</b>` : '')),
+              textposition: 'inside',
+              insidetextanchor: 'start',
+              textfont: { color: '#12202E', family: 'Roboto Condensed, sans-serif', size: 20 },
+              marker: { color: barColors },
+              hovertemplate: '<b>%{x}</b><br>%{y:,.1f} Pkt. (Starter)<br>Rang %{customdata}<extra></extra>'
+            }
+          ]}
+          layout={{
+            paper_bgcolor: 'transparent',
+            plot_bgcolor: 'transparent',
+            dragmode: false,
+            hovermode: 'closest',
+            hoverlabel: {
+              bgcolor: CHART_COLORS.surface,
+              bordercolor: CHART_COLORS.accent,
+              font: { color: CHART_COLORS.text, family: 'Roboto, sans-serif', size: 13 }
+            },
+            xaxis: {
+              fixedrange: true,
+              tickfont: { family: 'Roboto, sans-serif', size: 13, color: CHART_COLORS.text },
+              linecolor: CHART_COLORS.grid
+            },
+            yaxis: {
+              fixedrange: true,
+              gridcolor: CHART_COLORS.grid,
+              tickfont: { family: 'Roboto, sans-serif', size: 12, color: CHART_COLORS.textMuted }
+            },
+            showlegend: false,
+            height: 320,
+            margin: { l: 50, r: 20, t: 20, b: 30 },
+          }}
+          config={{ displayModeBar: false, responsive: true, scrollZoom: false, doubleClick: false }}
+        />
+      </div>
+    </div>
+  );
+};
+
 // NEU: Platzierungs-Historie als kleine Pokal-Reihe (Top 3 als Medaille,
 // Rest als Zahl-Chip)
 const PLACE_MEDALS = { 1: '🥇', 2: '🥈', 3: '🥉' };
@@ -1187,6 +1262,10 @@ const TeamSection = ({ team, anchorId }) => {
                 </div>
               </div>
             </div>
+
+            {legacyStats.starter_points_by_position && (
+              <LegacyPositionChart info={legacyStats.starter_points_by_position} />
+            )}
           </div>
         </details>
       )}
