@@ -36,33 +36,63 @@ const RankChip = ({ rank }) => {
 };
 
 // NEU: Legacy-Positionsstärke - Balkendiagramm (Starter-Punkte pro Position,
-// all-time oder je Saison) mit Dropdown. Farbe + Zahl im Balken = Liga-Rang.
+// all-time oder je Saison, Regular Season / Playoffs / beides) mit Buttons. Farbe + Zahl im Balken = Liga-Rang.
 const LEGACY_POSITIONS = ['QB', 'RB', 'WR', 'TE', 'K', 'DEF'];
+const LEGACY_PHASES = [
+  { key: 'both', label: 'Beides' },
+  { key: 'reg', label: 'Regular Season' },
+  { key: 'po', label: 'Playoffs' },
+];
 const LegacyPositionChart = ({ info }) => {
+  const [phase, setPhase] = useState('both');
   const [selected, setSelected] = useState('avg');
-  const options = ['avg', 'all', ...(info?.seasons || [])];
+  const phases = info?.phases || {};
+  const availablePhases = LEGACY_PHASES.filter((p) => phases[p.key]);
+  const phaseInfo = phases[phase] || phases.both || phases[availablePhases[0]?.key];
+  if (!phaseInfo) return null;
+  const options = ['avg', 'all', ...(phaseInfo.seasons || [])];
   const optionLabel = (o) => (o === 'avg' ? 'Avg.' : o === 'all' ? 'Alle' : o);
-  const current = info?.data?.[selected] || info?.data?.avg || info?.data?.all;
+  // Gibt es die gewählte Saison in dieser Phase nicht (z.B. keine Playoffs), auf Avg. zurückfallen
+  const activeKey = options.includes(selected) ? selected : 'avg';
+  const current = phaseInfo.data[activeKey];
   if (!current) return null;
-  const values = LEGACY_POSITIONS.map((pos) => current[pos]?.pts ?? 0);
+  // Jede Position hat ihre eigene Skala: Balkenhöhe = 0-100 relativ zum besten Team
+  // der Liga auf dieser Position (Punkte stehen unter dem Positionsnamen und im Hover).
+  const values = LEGACY_POSITIONS.map((pos) => current[pos]?.norm ?? 0);
+  const realPts = LEGACY_POSITIONS.map((pos) => current[pos]?.pts ?? 0);
+  const fmtPts = (v) => Number(v).toLocaleString('de-DE', { maximumFractionDigits: 1 });
   const ranks = LEGACY_POSITIONS.map((pos) => current[pos]?.rank);
   const barColors = ranks.map((r) => (r != null ? colorForRank(r) : '#8FA3B8'));
   return (
     <div className="legacy-position-chart">
       <h4 className="legacy-section-title">Punkte pro Position (Starter)</h4>
+      {availablePhases.length > 1 && (
+        <div className="legacy-position-buttons">
+          {availablePhases.map((p) => (
+            <button
+              type="button"
+              key={p.key}
+              className={`legacy-position-btn${phase === p.key ? ' active' : ''}`}
+              onClick={() => setPhase(p.key)}
+            >
+              {p.label}
+            </button>
+          ))}
+        </div>
+      )}
       <div className="legacy-position-buttons">
         {options.map((o) => (
           <button
             type="button"
             key={o}
-            className={`legacy-position-btn${selected === o ? ' active' : ''}`}
+            className={`legacy-position-btn${activeKey === o ? ' active' : ''}`}
             onClick={() => setSelected(o)}
           >
             {optionLabel(o)}
           </button>
         ))}
       </div>
-      {selected === 'avg' && (
+      {activeKey === 'avg' && (
         <p className="legacy-position-note">Durchschnittliche Starter-Punkte pro Spielwoche, alle Saisons.</p>
       )}
       <div className="legacy-position-plot">
@@ -74,13 +104,13 @@ const LegacyPositionChart = ({ info }) => {
               type: 'bar',
               x: LEGACY_POSITIONS,
               y: values,
-              customdata: ranks,
+              customdata: ranks.map((r, i) => [r, realPts[i]]),
               text: ranks.map((r) => (r != null ? `<b>${r}</b>` : '')),
               textposition: 'inside',
               insidetextanchor: 'start',
               textfont: { color: '#12202E', family: 'Roboto Condensed, sans-serif', size: 20 },
               marker: { color: barColors },
-              hovertemplate: '<b>%{x}</b><br>%{y:,.1f} Pkt. (Starter)<br>Rang %{customdata}<extra></extra>'
+              hovertemplate: '<b>%{x}</b><br>%{customdata[1]:,.1f} Pkt. (Starter)<br>Rang %{customdata[0]}<extra></extra>'
             }
           ]}
           layout={{
@@ -96,17 +126,21 @@ const LegacyPositionChart = ({ info }) => {
             },
             xaxis: {
               fixedrange: true,
+              tickvals: LEGACY_POSITIONS,
+              ticktext: LEGACY_POSITIONS.map((pos, i) => `<b>${pos}</b><br>${fmtPts(realPts[i])}`),
               tickfont: { family: 'Roboto, sans-serif', size: 13, color: CHART_COLORS.text },
               linecolor: CHART_COLORS.grid
             },
             yaxis: {
               fixedrange: true,
+              range: [0, 105],
+              showticklabels: false,
               gridcolor: CHART_COLORS.grid,
-              tickfont: { family: 'Roboto, sans-serif', size: 12, color: CHART_COLORS.textMuted }
+              zeroline: false
             },
             showlegend: false,
             height: 320,
-            margin: { l: 50, r: 20, t: 20, b: 30 },
+            margin: { l: 20, r: 20, t: 20, b: 50 },
           }}
           config={{ displayModeBar: false, responsive: true, scrollZoom: false, doubleClick: false }}
         />
