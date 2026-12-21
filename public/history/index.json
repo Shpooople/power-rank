@@ -76,5 +76,11 @@
     "week": 13,
     "file": "2026-week-13.json",
     "label": "2026 - Woche 13"
+  },
+  {
+    "season": "2026",
+    "week": 14,
+    "file": "2026-week-14.json",
+    "label": "2026 - Woche 14"
   }
 ]
