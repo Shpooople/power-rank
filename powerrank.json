@@ -1266,7 +1266,7 @@
       "outcome":"Sieg"
     },
     "THIS_WEEK_OPPONENT":"Berlindianapolis Colts",
-    "THIS_WEEK_WIN_PROB":43.2,
+    "THIS_WEEK_WIN_PROB":38.3,
     "POWER RANK":8,
     "Power Rank Score":6.82,
     "LAST_WEEK_POWER_RANK":4,
@@ -1416,16 +1416,16 @@
           "is_champion":false
         },
         {
+          "name":"Derrick Henry",
+          "points":483.1,
+          "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/3198.jpg",
+          "is_champion":true
+        },
+        {
           "name":"Tua Tagovailoa",
           "points":475.4,
           "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/6768.jpg",
           "is_champion":false
-        },
-        {
-          "name":"Derrick Henry",
-          "points":471.0,
-          "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/3198.jpg",
-          "is_champion":true
         },
         {
           "name":"George Pickens",
@@ -1440,10 +1440,10 @@
           "is_champion":false
         },
         {
-          "name":"Terry McLaurin",
-          "points":378.1,
-          "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/5927.jpg",
-          "is_champion":false
+          "name":"Caleb Williams",
+          "points":409.5,
+          "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/11560.jpg",
+          "is_champion":true
         }
       ],
       "scorers_by_position":{
@@ -1456,7 +1456,7 @@
           },
           {
             "name":"Caleb Williams",
-            "points":373.0,
+            "points":409.5,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/11560.jpg",
             "is_champion":true
           },
@@ -1502,7 +1502,7 @@
           },
           {
             "name":"Minnesota Vikings",
-            "points":147.2,
+            "points":148.8,
             "image_url":"https:\/\/sleepercdn.com\/images\/team_logos\/nfl\/min.png",
             "is_champion":true
           }
@@ -1530,7 +1530,7 @@
         "RB":[
           {
             "name":"Derrick Henry",
-            "points":471.0,
+            "points":483.1,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/3198.jpg",
             "is_champion":true
           },
@@ -1553,16 +1553,16 @@
             "is_champion":false
           },
           {
+            "name":"Kyle Monangai",
+            "points":222.8,
+            "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/12534.jpg",
+            "is_champion":true
+          },
+          {
             "name":"Jerome Ford",
             "points":216.3,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/8143.jpg",
             "is_champion":false
-          },
-          {
-            "name":"Kyle Monangai",
-            "points":210.1,
-            "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/12534.jpg",
-            "is_champion":true
           }
         ],
         "WR":[
@@ -1686,9 +1686,9 @@
         "week":5
       },
       "low_week":{
-        "points":7.75,
-        "season":"2026",
-        "week":15
+        "points":66.17,
+        "season":"2023",
+        "week":16
       },
       "high_player_week":{
         "points":48.1,
@@ -1714,7 +1714,7 @@
       "all_time_points_rank":2,
       "avg_placement_rank":1,
       "high_week_rank":8,
-      "low_week_rank":3,
+      "low_week_rank":7,
       "high_player_week_rank":8,
       "starter_points_by_position":{
         "phases":{
@@ -1730,17 +1730,17 @@
             "data":{
               "avg":{
                 "QB":{
-                  "pts":20.1,
-                  "rank":12,
-                  "norm":77
+                  "pts":20.5,
+                  "rank":10,
+                  "norm":78
                 },
                 "RB":{
-                  "pts":38.7,
+                  "pts":39.1,
                   "rank":3,
-                  "norm":95
+                  "norm":96
                 },
                 "WR":{
-                  "pts":40.0,
+                  "pts":40.1,
                   "rank":6,
                   "norm":77
                 },
@@ -1750,76 +1750,76 @@
                   "norm":62
                 },
                 "K":{
-                  "pts":9.1,
+                  "pts":9.2,
                   "rank":4,
-                  "norm":95
+                  "norm":96
                 },
                 "DEF":{
-                  "pts":10.2,
+                  "pts":10.3,
                   "rank":2,
                   "norm":98
                 }
               },
               "all":{
                 "QB":{
-                  "pts":1871.0,
-                  "rank":5,
-                  "norm":88
+                  "pts":1907.5,
+                  "rank":4,
+                  "norm":89
                 },
                 "RB":{
-                  "pts":3599.6,
-                  "rank":2,
-                  "norm":99
+                  "pts":3639.6,
+                  "rank":1,
+                  "norm":100
                 },
                 "WR":{
-                  "pts":3720.1,
+                  "pts":3729.7,
                   "rank":2,
                   "norm":94
                 },
                 "TE":{
-                  "pts":705.6,
+                  "pts":710.3,
                   "rank":8,
                   "norm":67
                 },
                 "K":{
-                  "pts":850.9,
+                  "pts":857.8,
                   "rank":1,
                   "norm":100
                 },
                 "DEF":{
-                  "pts":952.0,
+                  "pts":953.5,
                   "rank":1,
                   "norm":100
                 }
               },
               "2026":{
                 "QB":{
-                  "pts":319.5,
-                  "rank":8,
-                  "norm":77
+                  "pts":355.9,
+                  "rank":4,
+                  "norm":85
                 },
                 "RB":{
-                  "pts":662.4,
-                  "rank":2,
-                  "norm":89
+                  "pts":702.4,
+                  "rank":3,
+                  "norm":93
                 },
                 "WR":{
-                  "pts":506.7,
+                  "pts":516.4,
                   "rank":7,
-                  "norm":76
+                  "norm":77
                 },
                 "TE":{
-                  "pts":76.3,
+                  "pts":81.0,
                   "rank":12,
-                  "norm":41
+                  "norm":42
                 },
                 "K":{
-                  "pts":133.8,
-                  "rank":6,
+                  "pts":140.7,
+                  "rank":5,
                   "norm":91
                 },
                 "DEF":{
-                  "pts":183.2,
+                  "pts":184.8,
                   "rank":1,
                   "norm":100
                 }
@@ -2265,98 +2265,98 @@
             "data":{
               "avg":{
                 "QB":{
-                  "pts":23.3,
-                  "rank":4,
-                  "norm":87
+                  "pts":26.3,
+                  "rank":2,
+                  "norm":99
                 },
                 "RB":{
-                  "pts":34.7,
-                  "rank":8,
-                  "norm":72
+                  "pts":38.1,
+                  "rank":7,
+                  "norm":79
                 },
                 "WR":{
-                  "pts":36.7,
+                  "pts":37.5,
                   "rank":10,
-                  "norm":61
+                  "norm":62
                 },
                 "TE":{
-                  "pts":7.0,
+                  "pts":7.4,
                   "rank":10,
-                  "norm":44
+                  "norm":48
                 },
                 "K":{
-                  "pts":8.4,
-                  "rank":8,
-                  "norm":70
+                  "pts":9.0,
+                  "rank":7,
+                  "norm":75
                 },
                 "DEF":{
-                  "pts":9.0,
-                  "rank":8,
-                  "norm":56
+                  "pts":9.1,
+                  "rank":6,
+                  "norm":57
                 }
               },
               "all":{
                 "QB":{
-                  "pts":279.5,
+                  "pts":316.0,
                   "rank":1,
                   "norm":100
                 },
                 "RB":{
-                  "pts":416.8,
+                  "pts":456.9,
                   "rank":1,
                   "norm":100
                 },
                 "WR":{
-                  "pts":440.3,
+                  "pts":449.9,
                   "rank":1,
                   "norm":100
                 },
                 "TE":{
-                  "pts":84.0,
+                  "pts":88.8,
                   "rank":3,
-                  "norm":80
+                  "norm":84
                 },
                 "K":{
-                  "pts":100.5,
+                  "pts":107.4,
                   "rank":1,
                   "norm":100
                 },
                 "DEF":{
-                  "pts":107.5,
+                  "pts":109.0,
                   "rank":1,
                   "norm":100
                 }
               },
               "2026":{
                 "QB":{
-                  "pts":0.0,
-                  "rank":1,
-                  "norm":0
-                },
-                "RB":{
-                  "pts":0.0,
-                  "rank":2,
-                  "norm":0
-                },
-                "WR":{
-                  "pts":7.8,
+                  "pts":36.5,
                   "rank":1,
                   "norm":100
                 },
+                "RB":{
+                  "pts":40.0,
+                  "rank":2,
+                  "norm":79
+                },
+                "WR":{
+                  "pts":17.4,
+                  "rank":4,
+                  "norm":26
+                },
                 "TE":{
-                  "pts":0.0,
-                  "rank":1,
-                  "norm":0
+                  "pts":4.7,
+                  "rank":2,
+                  "norm":44
                 },
                 "K":{
-                  "pts":0.0,
-                  "rank":1,
-                  "norm":0
+                  "pts":6.9,
+                  "rank":4,
+                  "norm":48
                 },
                 "DEF":{
-                  "pts":0.0,
-                  "rank":1,
-                  "norm":0
+                  "pts":1.5,
+                  "rank":4,
+                  "norm":14
                 }
               },
               "2025":{
@@ -3912,7 +3912,7 @@
       "outcome":"Niederlage"
     },
     "THIS_WEEK_OPPONENT":"Gonna be golden",
-    "THIS_WEEK_WIN_PROB":43.5,
+    "THIS_WEEK_WIN_PROB":42.5,
     "POWER RANK":11,
     "Power Rank Score":9.2,
     "LAST_WEEK_POWER_RANK":9,
@@ -4037,7 +4037,7 @@
       "most_points":[
         {
           "name":"Matthew Stafford",
-          "points":654.5,
+          "points":674.5,
           "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/421.jpg",
           "is_champion":false
         },
@@ -4049,13 +4049,13 @@
         },
         {
           "name":"Bo Nix",
-          "points":446.0,
+          "points":476.7,
           "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/11563.jpg",
           "is_champion":false
         },
         {
           "name":"Los Angeles Rams",
-          "points":430.5,
+          "points":438.2,
           "image_url":"https:\/\/sleepercdn.com\/images\/team_logos\/nfl\/lar.png",
           "is_champion":false
         },
@@ -4067,7 +4067,7 @@
         },
         {
           "name":"Brandon Aubrey",
-          "points":410.2,
+          "points":416.0,
           "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/11533.jpg",
           "is_champion":true
         }
@@ -4076,13 +4076,13 @@
         "QB":[
           {
             "name":"Matthew Stafford",
-            "points":654.5,
+            "points":674.5,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/421.jpg",
             "is_champion":false
           },
           {
             "name":"Bo Nix",
-            "points":446.0,
+            "points":476.7,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/11563.jpg",
             "is_champion":false
           },
@@ -4096,7 +4096,7 @@
         "K":[
           {
             "name":"Brandon Aubrey",
-            "points":410.2,
+            "points":416.0,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/11533.jpg",
             "is_champion":true
           },
@@ -4116,13 +4116,13 @@
         "DEF":[
           {
             "name":"Los Angeles Rams",
-            "points":430.5,
+            "points":438.2,
             "image_url":"https:\/\/sleepercdn.com\/images\/team_logos\/nfl\/lar.png",
             "is_champion":false
           },
           {
             "name":"Buffalo Bills",
-            "points":342.2,
+            "points":346.0,
             "image_url":"https:\/\/sleepercdn.com\/images\/team_logos\/nfl\/buf.png",
             "is_champion":false
           },
@@ -4179,16 +4179,16 @@
             "is_champion":false
           },
           {
+            "name":"Bijan Robinson",
+            "points":252.6,
+            "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/9509.jpg",
+            "is_champion":false
+          },
+          {
             "name":"James Cook III",
             "points":251.7,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/8138.jpg",
             "is_champion":true
-          },
-          {
-            "name":"Bijan Robinson",
-            "points":241.1,
-            "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/9509.jpg",
-            "is_champion":false
           }
         ],
         "WR":[
@@ -4200,7 +4200,7 @@
           },
           {
             "name":"Chris Olave",
-            "points":349.9,
+            "points":368.3,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/8144.jpg",
             "is_champion":false
           },
@@ -4336,7 +4336,7 @@
       "all_time_points_rank":9,
       "avg_placement_rank":5,
       "high_week_rank":3,
-      "low_week_rank":8,
+      "low_week_rank":3,
       "high_player_week_rank":9,
       "starter_points_by_position":{
         "phases":{
@@ -4401,12 +4401,12 @@
                 "TE":{
                   "pts":855.0,
                   "rank":5,
-                  "norm":81
+                  "norm":80
                 },
                 "K":{
                   "pts":830.0,
                   "rank":2,
-                  "norm":98
+                  "norm":97
                 },
                 "DEF":{
                   "pts":732.2,
@@ -4423,22 +4423,22 @@
                 "RB":{
                   "pts":525.6,
                   "rank":6,
-                  "norm":71
+                  "norm":70
                 },
                 "WR":{
                   "pts":446.6,
-                  "rank":9,
+                  "rank":10,
                   "norm":67
                 },
                 "TE":{
                   "pts":164.2,
                   "rank":4,
-                  "norm":88
+                  "norm":85
                 },
                 "K":{
                   "pts":128.4,
                   "rank":8,
-                  "norm":87
+                  "norm":83
                 },
                 "DEF":{
                   "pts":117.8,
@@ -4885,7 +4885,7 @@
               "avg":{
                 "QB":{
                   "pts":24.5,
-                  "rank":2,
+                  "rank":3,
                   "norm":92
                 },
                 "RB":{
@@ -4895,13 +4895,13 @@
                 },
                 "WR":{
                   "pts":45.0,
-                  "rank":4,
+                  "rank":5,
                   "norm":74
                 },
                 "TE":{
                   "pts":6.2,
                   "rank":11,
-                  "norm":39
+                  "norm":40
                 },
                 "K":{
                   "pts":11.9,
@@ -4917,18 +4917,18 @@
               "all":{
                 "QB":{
                   "pts":122.7,
-                  "rank":6,
-                  "norm":44
+                  "rank":7,
+                  "norm":39
                 },
                 "RB":{
                   "pts":240.2,
-                  "rank":6,
-                  "norm":58
+                  "rank":7,
+                  "norm":53
                 },
                 "WR":{
                   "pts":224.9,
                   "rank":6,
-                  "norm":51
+                  "norm":50
                 },
                 "TE":{
                   "pts":31.0,
@@ -4937,13 +4937,13 @@
                 },
                 "K":{
                   "pts":59.6,
-                  "rank":4,
-                  "norm":59
+                  "rank":5,
+                  "norm":55
                 },
                 "DEF":{
                   "pts":69.8,
                   "rank":5,
-                  "norm":65
+                  "norm":64
                 }
               },
               "2024":{
@@ -5063,7 +5063,7 @@
     "Week 12 Waiver":3,
     "Week 13 Waiver":0,
     "Week 14 Waiver":1,
-    "INJURY_COUNT":3,
+    "INJURY_COUNT":2,
     "DISPLAY_WEEK_LABEL":"Woche 14"
   },
   {
@@ -5088,7 +5088,7 @@
     "WR Strength Count":2,
     "TE Strength Count":1,
     "K Strength Count":1,
-    "Bench Strength":87,
+    "Bench Strength":97,
     "Bench Strength Count":3,
     "STARTER_POINTS_BY_POS":{
       "QB":{
@@ -5123,6 +5123,89 @@
       }
     },
     "QB":[
+      {
+        "name":"Shedeur Sanders",
+        "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/12524.jpg",
+        "total_pts":60.3,
+        "games":6,
+        "ppg":10.1,
+        "week_log":[
+          {
+            "week":1,
+            "status":"ausfall",
+            "pts":0
+          },
+          {
+            "week":2,
+            "status":"ausfall",
+            "pts":0
+          },
+          {
+            "week":3,
+            "status":"gp",
+            "pts":0
+          },
+          {
+            "week":4,
+            "status":"ausfall",
+            "pts":0
+          },
+          {
+            "week":5,
+            "status":"ausfall",
+            "pts":0
+          },
+          {
+            "week":6,
+            "status":"ausfall",
+            "pts":0
+          },
+          {
+            "week":7,
+            "status":"ausfall",
+            "pts":0
+          },
+          {
+            "week":8,
+            "status":"gp",
+            "pts":0.08
+          },
+          {
+            "week":9,
+            "status":"gp",
+            "pts":22.68
+          },
+          {
+            "week":10,
+            "status":"ausfall",
+            "pts":0
+          },
+          {
+            "week":12,
+            "status":"gp",
+            "pts":0
+          },
+          {
+            "week":13,
+            "status":"gp",
+            "pts":21.86
+          },
+          {
+            "week":14,
+            "status":"gp",
+            "pts":15.7
+          }
+        ],
+        "comp":66,
+        "att":89,
+        "pass_yd":743,
+        "rush_yd":126,
+        "td":5,
+        "my_guy":false,
+        "my_guy_seasons":1,
+        "in_bank":false,
+        "in_strength":false
+      },
       {
         "name":"Dak Prescott",
         "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/3294.jpg",
@@ -5606,7 +5689,7 @@
         "td":3,
         "my_guy":false,
         "my_guy_seasons":1,
-        "in_bank":true,
+        "in_bank":false,
         "in_strength":false
       },
       {
@@ -5929,6 +6012,68 @@
       }
     ],
     "WR":[
+      {
+        "name":"Adonai Mitchell",
+        "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/11625.jpg",
+        "total_pts":72.5,
+        "games":9,
+        "ppg":8.1,
+        "week_log":[
+          {
+            "week":1,
+            "status":"gp",
+            "pts":7.5
+          },
+          {
+            "week":2,
+            "status":"gp",
+            "pts":9.3
+          },
+          {
+            "week":7,
+            "status":"gp",
+            "pts":0
+          },
+          {
+            "week":8,
+            "status":"gp",
+            "pts":23.7
+          },
+          {
+            "week":9,
+            "status":"gp",
+            "pts":0
+          },
+          {
+            "week":10,
+            "status":"gp",
+            "pts":7.4
+          },
+          {
+            "week":11,
+            "status":"gp",
+            "pts":4.0
+          },
+          {
+            "week":12,
+            "status":"gp",
+            "pts":14.0
+          },
+          {
+            "week":14,
+            "status":"gp",
+            "pts":6.6
+          }
+        ],
+        "targets":55,
+        "catches":25,
+        "yd":420,
+        "td":3,
+        "my_guy":false,
+        "my_guy_seasons":1,
+        "in_bank":true,
+        "in_strength":false
+      },
       {
         "name":"Nico Collins",
         "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/7569.jpg",
@@ -6425,7 +6570,7 @@
       "outcome":"Sieg"
     },
     "THIS_WEEK_OPPONENT":"TrevorMutantNinjaTutens",
-    "THIS_WEEK_WIN_PROB":37.4,
+    "THIS_WEEK_WIN_PROB":40.3,
     "POWER RANK":4,
     "Power Rank Score":5.58,
     "LAST_WEEK_POWER_RANK":5,
@@ -6434,8 +6579,8 @@
     "RB Strength Rank":2,
     "WR Strength Rank":11,
     "TE Strength Rank":2,
-    "K Strength Rank":6,
-    "Bench Strength Rank":5,
+    "K Strength Rank":5,
+    "Bench Strength Rank":3,
     "TREND Rank":9,
     "Average Points Rank":4,
     "TEAM_STATS":{
@@ -6457,6 +6602,12 @@
       }
     },
     "BADGES":[
+      {
+        "icon":"homer",
+        "label":"CLE-Homer",
+        "description":"3 Spieler von CLE im Kader - eindeutig ein Fan.",
+        "image_url":"https:\/\/sleepercdn.com\/images\/team_logos\/nfl\/cle.png"
+      },
       {
         "icon":"lock",
         "label":"Punktgenau",
@@ -6550,7 +6701,7 @@
         },
         {
           "name":"Dak Prescott",
-          "points":564.1,
+          "points":592.6,
           "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/3294.jpg",
           "is_champion":false
         },
@@ -6574,7 +6725,7 @@
         },
         {
           "name":"Trey McBride",
-          "points":433.3,
+          "points":443.9,
           "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/8130.jpg",
           "is_champion":false
         }
@@ -6589,7 +6740,7 @@
           },
           {
             "name":"Dak Prescott",
-            "points":564.1,
+            "points":592.6,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/3294.jpg",
             "is_champion":false
           },
@@ -6615,7 +6766,7 @@
           },
           {
             "name":"Matt Gay",
-            "points":89.3,
+            "points":103.6,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/6083.jpg",
             "is_champion":false
           }
@@ -6649,7 +6800,7 @@
           },
           {
             "name":"Trey McBride",
-            "points":433.3,
+            "points":443.9,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/8130.jpg",
             "is_champion":false
           },
@@ -6687,7 +6838,7 @@
           },
           {
             "name":"Jonathan Taylor",
-            "points":221.0,
+            "points":228.3,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/6813.jpg",
             "is_champion":false
           },
@@ -6724,24 +6875,24 @@
             "is_champion":false
           },
           {
+            "name":"Jameson Williams",
+            "points":177.0,
+            "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/8148.jpg",
+            "is_champion":false
+          },
+          {
             "name":"Jaylen Waddle",
             "points":173.6,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/7526.jpg",
             "is_champion":false
-          },
-          {
-            "name":"Jameson Williams",
-            "points":165.4,
-            "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/8148.jpg",
-            "is_champion":false
           }
         ]
       },
-      "waiver_moves":146,
+      "waiver_moves":148,
       "waiver_moves_by_season":[
         {
           "season":"2026",
-          "count":21
+          "count":23
         },
         {
           "season":"2025",
@@ -6835,7 +6986,7 @@
       "all_time_points_rank":6,
       "avg_placement_rank":9,
       "high_week_rank":6,
-      "low_week_rank":11,
+      "low_week_rank":9,
       "high_player_week_rank":4,
       "starter_points_by_position":{
         "phases":{
@@ -6851,19 +7002,19 @@
             "data":{
               "avg":{
                 "QB":{
-                  "pts":24.8,
+                  "pts":24.6,
                   "rank":4,
-                  "norm":95
+                  "norm":94
                 },
                 "RB":{
-                  "pts":34.6,
+                  "pts":34.8,
                   "rank":10,
                   "norm":85
                 },
                 "WR":{
-                  "pts":34.1,
-                  "rank":11,
-                  "norm":66
+                  "pts":33.9,
+                  "rank":13,
+                  "norm":65
                 },
                 "TE":{
                   "pts":12.2,
@@ -6871,78 +7022,78 @@
                   "norm":100
                 },
                 "K":{
-                  "pts":8.6,
+                  "pts":8.7,
                   "rank":9,
-                  "norm":89
+                  "norm":90
                 },
                 "DEF":{
-                  "pts":9.0,
+                  "pts":8.9,
                   "rank":8,
                   "norm":86
                 }
               },
               "all":{
                 "QB":{
-                  "pts":2131.7,
+                  "pts":2138.6,
                   "rank":1,
                   "norm":100
                 },
                 "RB":{
-                  "pts":2973.0,
+                  "pts":3023.9,
                   "rank":8,
-                  "norm":82
+                  "norm":83
                 },
                 "WR":{
-                  "pts":2930.3,
+                  "pts":2948.6,
                   "rank":8,
-                  "norm":74
+                  "norm":75
                 },
                 "TE":{
-                  "pts":1053.0,
+                  "pts":1063.6,
                   "rank":1,
                   "norm":100
                 },
                 "K":{
-                  "pts":739.3,
-                  "rank":6,
-                  "norm":87
+                  "pts":753.6,
+                  "rank":5,
+                  "norm":88
                 },
                 "DEF":{
-                  "pts":774.0,
+                  "pts":778.2,
                   "rank":6,
-                  "norm":81
+                  "norm":82
                 }
               },
               "2026":{
                 "QB":{
-                  "pts":344.6,
+                  "pts":351.6,
                   "rank":5,
-                  "norm":83
+                  "norm":84
                 },
                 "RB":{
-                  "pts":659.0,
-                  "rank":3,
-                  "norm":89
+                  "pts":709.9,
+                  "rank":2,
+                  "norm":94
                 },
                 "WR":{
-                  "pts":387.6,
+                  "pts":405.8,
                   "rank":11,
-                  "norm":58
+                  "norm":61
                 },
                 "TE":{
-                  "pts":182.8,
-                  "rank":2,
-                  "norm":98
+                  "pts":193.3,
+                  "rank":1,
+                  "norm":100
                 },
                 "K":{
-                  "pts":139.6,
-                  "rank":4,
-                  "norm":95
+                  "pts":153.9,
+                  "rank":3,
+                  "norm":100
                 },
                 "DEF":{
-                  "pts":139.5,
-                  "rank":6,
-                  "norm":76
+                  "pts":143.8,
+                  "rank":4,
+                  "norm":78
                 }
               },
               "2025":{
@@ -7377,72 +7528,105 @@
           },
           "po":{
             "seasons":[
+              "2026",
               "2022",
               "2021"
             ],
             "data":{
               "avg":{
                 "QB":{
-                  "pts":24.3,
-                  "rank":3,
-                  "norm":91
+                  "pts":21.4,
+                  "rank":8,
+                  "norm":80
                 },
                 "RB":{
-                  "pts":44.5,
+                  "pts":45.5,
                   "rank":2,
-                  "norm":93
+                  "norm":95
                 },
                 "WR":{
-                  "pts":37.2,
-                  "rank":8,
-                  "norm":62
+                  "pts":34.0,
+                  "rank":12,
+                  "norm":56
                 },
                 "TE":{
-                  "pts":15.8,
-                  "rank":1,
-                  "norm":100
+                  "pts":15.0,
+                  "rank":2,
+                  "norm":97
                 },
                 "K":{
-                  "pts":9.6,
-                  "rank":3,
-                  "norm":81
+                  "pts":10.4,
+                  "rank":4,
+                  "norm":87
                 },
                 "DEF":{
-                  "pts":7.6,
-                  "rank":9,
-                  "norm":48
+                  "pts":7.0,
+                  "rank":12,
+                  "norm":44
                 }
               },
               "all":{
                 "QB":{
-                  "pts":121.4,
-                  "rank":7,
-                  "norm":43
+                  "pts":128.3,
+                  "rank":6,
+                  "norm":41
                 },
                 "RB":{
-                  "pts":222.3,
-                  "rank":7,
-                  "norm":53
+                  "pts":273.2,
+                  "rank":5,
+                  "norm":60
                 },
                 "WR":{
-                  "pts":186.1,
+                  "pts":204.3,
                   "rank":7,
-                  "norm":42
+                  "norm":45
                 },
                 "TE":{
-                  "pts":79.2,
-                  "rank":5,
-                  "norm":75
+                  "pts":89.8,
+                  "rank":2,
+                  "norm":85
                 },
                 "K":{
-                  "pts":48.0,
-                  "rank":6,
-                  "norm":48
+                  "pts":62.3,
+                  "rank":4,
+                  "norm":58
                 },
                 "DEF":{
-                  "pts":38.0,
+                  "pts":42.2,
                   "rank":7,
-                  "norm":35
+                  "norm":39
+                }
+              },
+              "2026":{
+                "QB":{
+                  "pts":6.9,
+                  "rank":4,
+                  "norm":19
+                },
+                "RB":{
+                  "pts":50.9,
+                  "rank":1,
+                  "norm":100
+                },
+                "WR":{
+                  "pts":18.2,
+                  "rank":3,
+                  "norm":27
+                },
+                "TE":{
+                  "pts":10.6,
+                  "rank":1,
+                  "norm":100
+                },
+                "K":{
+                  "pts":14.3,
+                  "rank":1,
+                  "norm":100
+                },
+                "DEF":{
+                  "pts":4.2,
+                  "rank":3,
+                  "norm":40
                 }
               },
               "2022":{
@@ -9100,6 +9284,11 @@
     },
     "BADGES":[
       {
+        "icon":"hospital",
+        "label":"The Hospital",
+        "description":"6 verletzte Spieler im Kader (Out\/IR\/Questionable\/Doubtful) - die größte Krankenstation der Liga."
+      },
+      {
         "icon":"homer",
         "label":"NO-Homer",
         "description":"4 Spieler von NO im Kader - eindeutig ein Fan.",
@@ -9197,7 +9386,7 @@
       "most_points":[
         {
           "name":"Alvin Kamara",
-          "points":636.8,
+          "points":638.2,
           "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/4035.jpg",
           "is_champion":false
         },
@@ -9209,7 +9398,7 @@
         },
         {
           "name":"Jaylen Warren",
-          "points":444.6,
+          "points":449.0,
           "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/8228.jpg",
           "is_champion":false
         },
@@ -9261,16 +9450,16 @@
             "is_champion":false
           },
           {
+            "name":"Chase McLaughlin",
+            "points":121.7,
+            "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/6650.jpg",
+            "is_champion":false
+          },
+          {
             "name":"Harrison Butker",
             "points":118.0,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/4227.jpg",
             "is_champion":true
-          },
-          {
-            "name":"Chase McLaughlin",
-            "points":111.3,
-            "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/6650.jpg",
-            "is_champion":false
           }
         ],
         "DEF":[
@@ -9316,7 +9505,7 @@
         "RB":[
           {
             "name":"Alvin Kamara",
-            "points":636.8,
+            "points":638.2,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/4035.jpg",
             "is_champion":false
           },
@@ -9328,7 +9517,7 @@
           },
           {
             "name":"Jaylen Warren",
-            "points":444.6,
+            "points":449.0,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/8228.jpg",
             "is_champion":false
           },
@@ -9354,7 +9543,7 @@
         "WR":[
           {
             "name":"Amon-Ra St. Brown",
-            "points":276.4,
+            "points":281.5,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/7547.jpg",
             "is_champion":true
           },
@@ -9366,7 +9555,7 @@
           },
           {
             "name":"DK Metcalf",
-            "points":235.4,
+            "points":245.9,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/5846.jpg",
             "is_champion":false
           },
@@ -9460,9 +9649,9 @@
         "week":9
       },
       "low_week":{
-        "points":79.29,
-        "season":"2023",
-        "week":6
+        "points":72.08,
+        "season":"2026",
+        "week":15
       },
       "high_player_week":{
         "points":55.6,
@@ -9488,7 +9677,7 @@
       "all_time_points_rank":4,
       "avg_placement_rank":4,
       "high_week_rank":5,
-      "low_week_rank":12,
+      "low_week_rank":11,
       "high_player_week_rank":2,
       "starter_points_by_position":{
         "phases":{
@@ -9505,7 +9694,7 @@
               "avg":{
                 "QB":{
                   "pts":20.2,
-                  "rank":10,
+                  "rank":11,
                   "norm":77
                 },
                 "RB":{
@@ -9515,7 +9704,7 @@
                 },
                 "WR":{
                   "pts":34.4,
-                  "rank":10,
+                  "rank":11,
                   "norm":66
                 },
                 "TE":{
@@ -9525,7 +9714,7 @@
                 },
                 "K":{
                   "pts":8.7,
-                  "rank":7,
+                  "rank":8,
                   "norm":90
                 },
                 "DEF":{
@@ -9542,7 +9731,7 @@
                 },
                 "RB":{
                   "pts":3631.6,
-                  "rank":1,
+                  "rank":2,
                   "norm":100
                 },
                 "WR":{
@@ -9553,7 +9742,7 @@
                 "TE":{
                   "pts":978.9,
                   "rank":2,
-                  "norm":93
+                  "norm":92
                 },
                 "K":{
                   "pts":776.4,
@@ -9575,7 +9764,7 @@
                 "RB":{
                   "pts":644.8,
                   "rank":4,
-                  "norm":87
+                  "norm":85
                 },
                 "WR":{
                   "pts":355.3,
@@ -9585,12 +9774,12 @@
                 "TE":{
                   "pts":159.0,
                   "rank":5,
-                  "norm":85
+                  "norm":82
                 },
                 "K":{
                   "pts":123.6,
                   "rank":11,
-                  "norm":84
+                  "norm":80
                 },
                 "DEF":{
                   "pts":88.8,
@@ -10048,17 +10237,17 @@
                 },
                 "WR":{
                   "pts":36.8,
-                  "rank":9,
+                  "rank":11,
                   "norm":61
                 },
                 "TE":{
                   "pts":10.5,
                   "rank":8,
-                  "norm":66
+                  "norm":68
                 },
                 "K":{
                   "pts":9.3,
-                  "rank":4,
+                  "rank":6,
                   "norm":78
                 },
                 "DEF":{
@@ -10071,32 +10260,32 @@
                 "QB":{
                   "pts":147.2,
                   "rank":5,
-                  "norm":53
+                  "norm":47
                 },
                 "RB":{
                   "pts":349.9,
                   "rank":3,
-                  "norm":84
+                  "norm":77
                 },
                 "WR":{
                   "pts":294.4,
                   "rank":3,
-                  "norm":67
+                  "norm":65
                 },
                 "TE":{
                   "pts":83.9,
-                  "rank":4,
+                  "rank":5,
                   "norm":80
                 },
                 "K":{
                   "pts":74.5,
                   "rank":2,
-                  "norm":74
+                  "norm":69
                 },
                 "DEF":{
                   "pts":79.5,
                   "rank":3,
-                  "norm":74
+                  "norm":73
                 }
               },
               "2024":{
@@ -10248,7 +10437,7 @@
     "Week 12 Waiver":1,
     "Week 13 Waiver":3,
     "Week 14 Waiver":0,
-    "INJURY_COUNT":5,
+    "INJURY_COUNT":6,
     "DISPLAY_WEEK_LABEL":"Woche 14"
   },
   {
@@ -11728,7 +11917,7 @@
       "most_points":[
         {
           "name":"Josh Jacobs",
-          "points":614.8,
+          "points":633.0,
           "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/5850.jpg",
           "is_champion":false
         },
@@ -11847,7 +12036,7 @@
         "RB":[
           {
             "name":"Josh Jacobs",
-            "points":614.8,
+            "points":633.0,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/5850.jpg",
             "is_champion":false
           },
@@ -11995,9 +12184,9 @@
         "week":5
       },
       "low_week":{
-        "points":11.25,
+        "points":71.63,
         "season":"2026",
-        "week":15
+        "week":6
       },
       "high_player_week":{
         "points":47.55,
@@ -12023,7 +12212,7 @@
       "all_time_points_rank":1,
       "avg_placement_rank":2,
       "high_week_rank":2,
-      "low_week_rank":4,
+      "low_week_rank":10,
       "high_player_week_rank":10,
       "starter_points_by_position":{
         "phases":{
@@ -12040,12 +12229,12 @@
               "avg":{
                 "QB":{
                   "pts":20.1,
-                  "rank":11,
+                  "rank":12,
                   "norm":77
                 },
                 "RB":{
                   "pts":37.4,
-                  "rank":7,
+                  "rank":8,
                   "norm":92
                 },
                 "WR":{
@@ -12088,12 +12277,12 @@
                 "TE":{
                   "pts":943.0,
                   "rank":3,
-                  "norm":90
+                  "norm":89
                 },
                 "K":{
                   "pts":740.3,
-                  "rank":5,
-                  "norm":87
+                  "rank":6,
+                  "norm":86
                 },
                 "DEF":{
                   "pts":827.5,
@@ -12104,13 +12293,13 @@
               "2026":{
                 "QB":{
                   "pts":329.6,
-                  "rank":7,
+                  "rank":8,
                   "norm":79
                 },
                 "RB":{
                   "pts":389.3,
                   "rank":11,
-                  "norm":53
+                  "norm":52
                 },
                 "WR":{
                   "pts":668.5,
@@ -12120,12 +12309,12 @@
                 "TE":{
                   "pts":116.8,
                   "rank":7,
-                  "norm":63
+                  "norm":60
                 },
                 "K":{
                   "pts":119.0,
                   "rank":12,
-                  "norm":81
+                  "norm":77
                 },
                 "DEF":{
                   "pts":147.0,
@@ -12580,18 +12769,18 @@
                 },
                 "RB":{
                   "pts":36.1,
-                  "rank":7,
+                  "rank":8,
                   "norm":75
                 },
                 "WR":{
                   "pts":39.3,
-                  "rank":5,
+                  "rank":7,
                   "norm":65
                 },
                 "TE":{
                   "pts":10.5,
                   "rank":7,
-                  "norm":67
+                  "norm":68
                 },
                 "K":{
                   "pts":7.1,
@@ -12600,7 +12789,7 @@
                 },
                 "DEF":{
                   "pts":7.2,
-                  "rank":10,
+                  "rank":11,
                   "norm":45
                 }
               },
@@ -12608,17 +12797,17 @@
                 "QB":{
                   "pts":186.3,
                   "rank":2,
-                  "norm":67
+                  "norm":59
                 },
                 "RB":{
                   "pts":361.5,
                   "rank":2,
-                  "norm":87
+                  "norm":79
                 },
                 "WR":{
                   "pts":393.0,
                   "rank":2,
-                  "norm":89
+                  "norm":87
                 },
                 "TE":{
                   "pts":105.4,
@@ -12628,12 +12817,12 @@
                 "K":{
                   "pts":70.7,
                   "rank":3,
-                  "norm":70
+                  "norm":66
                 },
                 "DEF":{
                   "pts":71.5,
                   "rank":4,
-                  "norm":67
+                  "norm":66
                 }
               },
               "2025":{
@@ -12849,7 +13038,7 @@
     "Week 12 Waiver":0,
     "Week 13 Waiver":0,
     "Week 14 Waiver":0,
-    "INJURY_COUNT":2,
+    "INJURY_COUNT":4,
     "DISPLAY_WEEK_LABEL":"Woche 14"
   },
   {
@@ -14364,7 +14553,7 @@
       "outcome":"Niederlage"
     },
     "THIS_WEEK_OPPONENT":"Robinson Corum Adventures",
-    "THIS_WEEK_WIN_PROB":56.5,
+    "THIS_WEEK_WIN_PROB":57.5,
     "POWER RANK":7,
     "Power Rank Score":6.22,
     "LAST_WEEK_POWER_RANK":7,
@@ -14373,7 +14562,7 @@
     "RB Strength Rank":8,
     "WR Strength Rank":7,
     "TE Strength Rank":7,
-    "K Strength Rank":4,
+    "K Strength Rank":3,
     "Bench Strength Rank":9,
     "TREND Rank":3,
     "Average Points Rank":8,
@@ -14495,7 +14684,7 @@
         },
         {
           "name":"Jaylen Waddle",
-          "points":524.2,
+          "points":533.4,
           "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/7526.jpg",
           "is_champion":false
         },
@@ -14507,7 +14696,7 @@
         },
         {
           "name":"Ja'Marr Chase",
-          "points":484.6,
+          "points":507.9,
           "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/7564.jpg",
           "is_champion":false
         },
@@ -14518,10 +14707,10 @@
           "is_champion":true
         },
         {
-          "name":"Chuba Hubbard",
-          "points":404.2,
-          "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/7594.jpg",
-          "is_champion":true
+          "name":"Josh Allen",
+          "points":407.2,
+          "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/4984.jpg",
+          "is_champion":false
         }
       ],
       "scorers_by_position":{
@@ -14533,15 +14722,15 @@
             "is_champion":false
           },
           {
-            "name":"Joe Burrow",
-            "points":377.6,
-            "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/6770.jpg",
+            "name":"Josh Allen",
+            "points":407.2,
+            "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/4984.jpg",
             "is_champion":false
           },
           {
-            "name":"Josh Allen",
-            "points":364.0,
-            "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/4984.jpg",
+            "name":"Joe Burrow",
+            "points":377.6,
+            "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/6770.jpg",
             "is_champion":false
           }
         ],
@@ -14554,7 +14743,7 @@
           },
           {
             "name":"Spencer Shrader",
-            "points":124.2,
+            "points":126.2,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/12185.jpg",
             "is_champion":false
           },
@@ -14574,7 +14763,7 @@
           },
           {
             "name":"New York Jets",
-            "points":147.5,
+            "points":159.5,
             "image_url":"https:\/\/sleepercdn.com\/images\/team_logos\/nfl\/nyj.png",
             "is_champion":true
           },
@@ -14646,13 +14835,13 @@
         "WR":[
           {
             "name":"Jaylen Waddle",
-            "points":524.2,
+            "points":533.4,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/7526.jpg",
             "is_champion":false
           },
           {
             "name":"Ja'Marr Chase",
-            "points":484.6,
+            "points":507.9,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/7564.jpg",
             "is_champion":false
           },
@@ -14788,7 +14977,7 @@
       "all_time_points_rank":7,
       "avg_placement_rank":8,
       "high_week_rank":7,
-      "low_week_rank":9,
+      "low_week_rank":4,
       "high_player_week_rank":6,
       "starter_points_by_position":{
         "phases":{
@@ -14837,7 +15026,7 @@
               "all":{
                 "QB":{
                   "pts":1871.6,
-                  "rank":4,
+                  "rank":5,
                   "norm":88
                 },
                 "RB":{
@@ -14858,7 +15047,7 @@
                 "K":{
                   "pts":702.6,
                   "rank":9,
-                  "norm":83
+                  "norm":82
                 },
                 "DEF":{
                   "pts":752.8,
@@ -14875,7 +15064,7 @@
                 "RB":{
                   "pts":490.6,
                   "rank":7,
-                  "norm":66
+                  "norm":65
                 },
                 "WR":{
                   "pts":539.8,
@@ -14885,12 +15074,12 @@
                 "TE":{
                   "pts":95.2,
                   "rank":9,
-                  "norm":51
+                  "norm":49
                 },
                 "K":{
                   "pts":139.3,
-                  "rank":5,
-                  "norm":95
+                  "rank":6,
+                  "norm":90
                 },
                 "DEF":{
                   "pts":88.8,
@@ -15353,16 +15542,16 @@
                 "TE":{
                   "pts":12.5,
                   "rank":5,
-                  "norm":79
+                  "norm":81
                 },
                 "K":{
                   "pts":8.8,
-                  "rank":5,
+                  "rank":8,
                   "norm":73
                 },
                 "DEF":{
                   "pts":9.0,
-                  "rank":6,
+                  "rank":7,
                   "norm":56
                 }
               },
@@ -15370,17 +15559,17 @@
                 "QB":{
                   "pts":91.8,
                   "rank":8,
-                  "norm":33
+                  "norm":29
                 },
                 "RB":{
                   "pts":90.1,
-                  "rank":8,
-                  "norm":22
+                  "rank":9,
+                  "norm":20
                 },
                 "WR":{
                   "pts":236.8,
                   "rank":4,
-                  "norm":54
+                  "norm":53
                 },
                 "TE":{
                   "pts":50.0,
@@ -15390,7 +15579,7 @@
                 "K":{
                   "pts":35.0,
                   "rank":8,
-                  "norm":35
+                  "norm":33
                 },
                 "DEF":{
                   "pts":36.0,
@@ -15515,7 +15704,7 @@
     "Week 12 Waiver":2,
     "Week 13 Waiver":2,
     "Week 14 Waiver":2,
-    "INJURY_COUNT":3,
+    "INJURY_COUNT":4,
     "DISPLAY_WEEK_LABEL":"Woche 14"
   },
   {
@@ -17124,15 +17313,15 @@
           "is_champion":false
         },
         {
-          "name":"Jonathan Taylor",
-          "points":352.4,
-          "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/6813.jpg",
+          "name":"Rome Odunze",
+          "points":352.8,
+          "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/11620.jpg",
           "is_champion":false
         },
         {
-          "name":"Tyler Lockett",
-          "points":345.0,
-          "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/2374.jpg",
+          "name":"Jonathan Taylor",
+          "points":352.4,
+          "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/6813.jpg",
           "is_champion":false
         }
       ],
@@ -17165,15 +17354,15 @@
             "is_champion":false
           },
           {
-            "name":"Jake Elliott",
-            "points":93.0,
-            "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/4195.jpg",
+            "name":"Jake Bates",
+            "points":93.4,
+            "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/11539.jpg",
             "is_champion":false
           },
           {
-            "name":"Harrison Butker",
-            "points":88.8,
-            "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/4227.jpg",
+            "name":"Jake Elliott",
+            "points":93.0,
+            "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/4195.jpg",
             "is_champion":false
           }
         ],
@@ -17200,7 +17389,7 @@
         "TE":[
           {
             "name":"Kyle Pitts Sr.",
-            "points":233.9,
+            "points":249.1,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/7553.jpg",
             "is_champion":false
           },
@@ -17263,15 +17452,21 @@
             "is_champion":false
           },
           {
+            "name":"Rome Odunze",
+            "points":352.8,
+            "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/11620.jpg",
+            "is_champion":false
+          },
+          {
             "name":"Tyler Lockett",
             "points":345.0,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/2374.jpg",
             "is_champion":false
           },
           {
-            "name":"Rome Odunze",
-            "points":338.8,
-            "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/11620.jpg",
+            "name":"Jaxon Smith-Njigba",
+            "points":320.4,
+            "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/9488.jpg",
             "is_champion":false
           },
           {
@@ -17284,12 +17479,6 @@
             "name":"DeAndre Hopkins",
             "points":314.2,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/1426.jpg",
-            "is_champion":false
-          },
-          {
-            "name":"Jaxon Smith-Njigba",
-            "points":304.4,
-            "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/9488.jpg",
             "is_champion":false
           }
         ]
@@ -17360,8 +17549,8 @@
         "week":2
       },
       "low_week":{
-        "points":6.85,
-        "season":"2026",
+        "points":50.27,
+        "season":"2023",
         "week":15
       },
       "high_player_week":{
@@ -17388,7 +17577,7 @@
       "all_time_points_rank":8,
       "avg_placement_rank":7,
       "high_week_rank":9,
-      "low_week_rank":2,
+      "low_week_rank":1,
       "high_player_week_rank":7,
       "starter_points_by_position":{
         "phases":{
@@ -17438,7 +17627,7 @@
                 "QB":{
                   "pts":1972.7,
                   "rank":3,
-                  "norm":93
+                  "norm":92
                 },
                 "RB":{
                   "pts":3172.4,
@@ -17453,12 +17642,12 @@
                 "TE":{
                   "pts":726.6,
                   "rank":7,
-                  "norm":69
+                  "norm":68
                 },
                 "K":{
                   "pts":712.2,
                   "rank":8,
-                  "norm":84
+                  "norm":83
                 },
                 "DEF":{
                   "pts":793.5,
@@ -17469,13 +17658,13 @@
               "2026":{
                 "QB":{
                   "pts":339.1,
-                  "rank":6,
+                  "rank":7,
                   "norm":81
                 },
                 "RB":{
                   "pts":294.3,
                   "rank":12,
-                  "norm":40
+                  "norm":39
                 },
                 "WR":{
                   "pts":592.8,
@@ -17485,17 +17674,17 @@
                 "TE":{
                   "pts":84.5,
                   "rank":11,
-                  "norm":45
+                  "norm":44
                 },
                 "K":{
                   "pts":126.3,
                   "rank":9,
-                  "norm":86
+                  "norm":82
                 },
                 "DEF":{
                   "pts":141.2,
-                  "rank":5,
-                  "norm":77
+                  "rank":7,
+                  "norm":76
                 }
               },
               "2025":{
@@ -17948,17 +18137,17 @@
                 },
                 "WR":{
                   "pts":38.3,
-                  "rank":7,
+                  "rank":9,
                   "norm":63
                 },
                 "TE":{
                   "pts":5.8,
-                  "rank":12,
-                  "norm":37
+                  "rank":13,
+                  "norm":38
                 },
                 "K":{
                   "pts":7.9,
-                  "rank":10,
+                  "rank":11,
                   "norm":66
                 },
                 "DEF":{
@@ -17971,17 +18160,17 @@
                 "QB":{
                   "pts":160.2,
                   "rank":4,
-                  "norm":57
+                  "norm":51
                 },
                 "RB":{
                   "pts":254.6,
-                  "rank":5,
-                  "norm":61
+                  "rank":6,
+                  "norm":56
                 },
                 "WR":{
                   "pts":229.9,
                   "rank":5,
-                  "norm":52
+                  "norm":51
                 },
                 "TE":{
                   "pts":34.9,
@@ -17991,12 +18180,12 @@
                 "K":{
                   "pts":47.2,
                   "rank":7,
-                  "norm":47
+                  "norm":44
                 },
                 "DEF":{
                   "pts":62.0,
                   "rank":6,
-                  "norm":58
+                  "norm":57
                 }
               },
               "2025":{
@@ -19548,7 +19737,7 @@
       "outcome":"Niederlage"
     },
     "THIS_WEEK_OPPONENT":"Chuba Chups",
-    "THIS_WEEK_WIN_PROB":44.5,
+    "THIS_WEEK_WIN_PROB":41.9,
     "POWER RANK":9,
     "Power Rank Score":7.55,
     "LAST_WEEK_POWER_RANK":8,
@@ -19580,11 +19769,6 @@
       }
     },
     "BADGES":[
-      {
-        "icon":"hospital",
-        "label":"The Hospital",
-        "description":"7 verletzte Spieler im Kader (Out\/IR\/Questionable\/Doubtful) - die größte Krankenstation der Liga."
-      },
       {
         "icon":"egg",
         "label":"Klingeling, hier kommt der Eiermann",
@@ -19675,15 +19859,15 @@
           "is_champion":false
         },
         {
-          "name":"A.J. Brown",
-          "points":385.7,
-          "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/5859.jpg",
+          "name":"Joe Burrow",
+          "points":403.1,
+          "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/6770.jpg",
           "is_champion":false
         },
         {
-          "name":"Joe Burrow",
-          "points":380.9,
-          "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/6770.jpg",
+          "name":"A.J. Brown",
+          "points":385.7,
+          "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/5859.jpg",
           "is_champion":false
         },
         {
@@ -19693,15 +19877,15 @@
           "is_champion":false
         },
         {
-          "name":"Saquon Barkley",
-          "points":357.5,
-          "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/4866.jpg",
+          "name":"Jahmyr Gibbs",
+          "points":375.9,
+          "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/9221.jpg",
           "is_champion":false
         },
         {
-          "name":"Jahmyr Gibbs",
-          "points":346.4,
-          "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/9221.jpg",
+          "name":"Saquon Barkley",
+          "points":357.5,
+          "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/4866.jpg",
           "is_champion":false
         }
       ],
@@ -19715,7 +19899,7 @@
           },
           {
             "name":"Joe Burrow",
-            "points":380.9,
+            "points":403.1,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/6770.jpg",
             "is_champion":false
           },
@@ -19735,7 +19919,7 @@
           },
           {
             "name":"Cairo Santos",
-            "points":111.9,
+            "points":114.9,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/2020.jpg",
             "is_champion":false
           },
@@ -19755,7 +19939,7 @@
           },
           {
             "name":"Tampa Bay Buccaneers",
-            "points":56.8,
+            "points":63.2,
             "image_url":"https:\/\/sleepercdn.com\/images\/team_logos\/nfl\/tb.png",
             "is_champion":false
           },
@@ -19775,7 +19959,7 @@
           },
           {
             "name":"Harold Fannin Jr.",
-            "points":133.6,
+            "points":149.5,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/12506.jpg",
             "is_champion":false
           },
@@ -19794,20 +19978,20 @@
             "is_champion":false
           },
           {
+            "name":"Jahmyr Gibbs",
+            "points":375.9,
+            "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/9221.jpg",
+            "is_champion":false
+          },
+          {
             "name":"Saquon Barkley",
             "points":357.5,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/4866.jpg",
             "is_champion":false
           },
           {
-            "name":"Jahmyr Gibbs",
-            "points":346.4,
-            "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/9221.jpg",
-            "is_champion":false
-          },
-          {
             "name":"Rachaad White",
-            "points":234.3,
+            "points":238.9,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/8136.jpg",
             "is_champion":false
           },
@@ -19839,7 +20023,7 @@
           },
           {
             "name":"George Pickens",
-            "points":165.6,
+            "points":178.1,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/8137.jpg",
             "is_champion":false
           },
@@ -19905,9 +20089,9 @@
         "week":10
       },
       "low_week":{
-        "points":14.35,
+        "points":82.37,
         "season":"2026",
-        "week":15
+        "week":6
       },
       "high_player_week":{
         "points":54.18,
@@ -19922,9 +20106,9 @@
         "ties":0
       },
       "opfer":{
-        "name":"jay88",
-        "wins":3,
-        "losses":1,
+        "name":"Shpooople",
+        "wins":5,
+        "losses":2,
         "ties":0
       },
       "win_pct_rank":3,
@@ -19933,7 +20117,7 @@
       "all_time_points_rank":11,
       "avg_placement_rank":3,
       "high_week_rank":10,
-      "low_week_rank":5,
+      "low_week_rank":12,
       "high_player_week_rank":3,
       "starter_points_by_position":{
         "phases":{
@@ -19952,7 +20136,7 @@
                 },
                 "RB":{
                   "pts":37.5,
-                  "rank":6,
+                  "rank":7,
                   "norm":92
                 },
                 "WR":{
@@ -19972,7 +20156,7 @@
                 },
                 "DEF":{
                   "pts":7.5,
-                  "rank":13,
+                  "rank":14,
                   "norm":72
                 }
               },
@@ -20000,7 +20184,7 @@
                 "K":{
                   "pts":372.0,
                   "rank":12,
-                  "norm":44
+                  "norm":43
                 },
                 "DEF":{
                   "pts":332.0,
@@ -20016,8 +20200,8 @@
                 },
                 "RB":{
                   "pts":479.4,
-                  "rank":9,
-                  "norm":65
+                  "rank":10,
+                  "norm":64
                 },
                 "WR":{
                   "pts":524.7,
@@ -20027,12 +20211,12 @@
                 "TE":{
                   "pts":137.0,
                   "rank":6,
-                  "norm":73
+                  "norm":71
                 },
                 "K":{
                   "pts":124.7,
                   "rank":10,
-                  "norm":85
+                  "norm":81
                 },
                 "DEF":{
                   "pts":82.8,
@@ -20283,7 +20467,7 @@
               "avg":{
                 "QB":{
                   "pts":10.4,
-                  "rank":13,
+                  "rank":14,
                   "norm":39
                 },
                 "RB":{
@@ -20298,12 +20482,12 @@
                 },
                 "TE":{
                   "pts":5.7,
-                  "rank":13,
-                  "norm":36
+                  "rank":14,
+                  "norm":37
                 },
                 "K":{
                   "pts":8.4,
-                  "rank":7,
+                  "rank":10,
                   "norm":71
                 },
                 "DEF":{
@@ -20320,12 +20504,12 @@
                 },
                 "RB":{
                   "pts":86.1,
-                  "rank":9,
-                  "norm":21
+                  "rank":10,
+                  "norm":19
                 },
                 "WR":{
                   "pts":105.7,
-                  "rank":10,
+                  "rank":12,
                   "norm":24
                 },
                 "TE":{
@@ -20336,12 +20520,12 @@
                 "K":{
                   "pts":16.9,
                   "rank":13,
-                  "norm":17
+                  "norm":16
                 },
                 "DEF":{
                   "pts":32.0,
                   "rank":9,
-                  "norm":30
+                  "norm":29
                 }
               },
               "2024":{
@@ -20433,7 +20617,7 @@
     "Week 12 Waiver":0,
     "Week 13 Waiver":2,
     "Week 14 Waiver":0,
-    "INJURY_COUNT":7,
+    "INJURY_COUNT":3,
     "DISPLAY_WEEK_LABEL":"Woche 14"
   },
   {
@@ -21877,7 +22061,7 @@
       "outcome":"Sieg"
     },
     "THIS_WEEK_OPPONENT":"Schlemmerfilet Bortleaise",
-    "THIS_WEEK_WIN_PROB":56.8,
+    "THIS_WEEK_WIN_PROB":61.7,
     "POWER RANK":5,
     "Power Rank Score":5.88,
     "LAST_WEEK_POWER_RANK":6,
@@ -21886,7 +22070,7 @@
     "RB Strength Rank":11,
     "WR Strength Rank":1,
     "TE Strength Rank":7,
-    "K Strength Rank":4,
+    "K Strength Rank":3,
     "Bench Strength Rank":8,
     "TREND Rank":4,
     "Average Points Rank":7,
@@ -22018,15 +22202,15 @@
           "is_champion":false
         },
         {
-          "name":"Justin Herbert",
-          "points":373.2,
-          "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/6797.jpg",
+          "name":"Malik Nabers",
+          "points":392.0,
+          "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/11632.jpg",
           "is_champion":false
         },
         {
-          "name":"Malik Nabers",
-          "points":372.6,
-          "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/11632.jpg",
+          "name":"Justin Herbert",
+          "points":373.2,
+          "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/6797.jpg",
           "is_champion":false
         },
         {
@@ -22052,22 +22236,22 @@
           },
           {
             "name":"Jared Goff",
-            "points":227.2,
+            "points":234.6,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/3163.jpg",
             "is_champion":false
           }
         ],
         "K":[
           {
-            "name":"Chris Boswell",
-            "points":152.9,
-            "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/1945.jpg",
+            "name":"Tyler Bass",
+            "points":155.4,
+            "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/7042.jpg",
             "is_champion":false
           },
           {
-            "name":"Tyler Bass",
-            "points":146.2,
-            "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/7042.jpg",
+            "name":"Chris Boswell",
+            "points":152.9,
+            "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/1945.jpg",
             "is_champion":false
           },
           {
@@ -22086,7 +22270,7 @@
           },
           {
             "name":"Pittsburgh Steelers",
-            "points":176.5,
+            "points":187.2,
             "image_url":"https:\/\/sleepercdn.com\/images\/team_logos\/nfl\/pit.png",
             "is_champion":false
           },
@@ -22132,7 +22316,7 @@
           },
           {
             "name":"Chase Brown",
-            "points":314.5,
+            "points":325.9,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/9224.jpg",
             "is_champion":false
           },
@@ -22158,7 +22342,7 @@
         "WR":[
           {
             "name":"Malik Nabers",
-            "points":372.6,
+            "points":392.0,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/11632.jpg",
             "is_champion":false
           },
@@ -22272,9 +22456,9 @@
         "week":5
       },
       "low_week":{
-        "points":3.05,
-        "season":"2026",
-        "week":15
+        "points":67.6,
+        "season":"2023",
+        "week":5
       },
       "high_player_week":{
         "points":55.9,
@@ -22300,7 +22484,7 @@
       "all_time_points_rank":5,
       "avg_placement_rank":10,
       "high_week_rank":4,
-      "low_week_rank":1,
+      "low_week_rank":8,
       "high_player_week_rank":1,
       "starter_points_by_position":{
         "phases":{
@@ -22316,19 +22500,19 @@
             "data":{
               "avg":{
                 "QB":{
-                  "pts":18.9,
+                  "pts":19.1,
                   "rank":14,
-                  "norm":72
+                  "norm":73
                 },
                 "RB":{
-                  "pts":37.3,
-                  "rank":8,
-                  "norm":91
+                  "pts":37.5,
+                  "rank":6,
+                  "norm":92
                 },
                 "WR":{
-                  "pts":39.6,
+                  "pts":40.0,
                   "rank":7,
-                  "norm":76
+                  "norm":77
                 },
                 "TE":{
                   "pts":8.0,
@@ -22336,78 +22520,78 @@
                   "norm":65
                 },
                 "K":{
-                  "pts":8.7,
-                  "rank":8,
-                  "norm":90
+                  "pts":8.8,
+                  "rank":7,
+                  "norm":91
                 },
                 "DEF":{
-                  "pts":8.8,
+                  "pts":8.9,
                   "rank":11,
-                  "norm":84
+                  "norm":85
                 }
               },
               "all":{
                 "QB":{
-                  "pts":1583.9,
+                  "pts":1600.5,
                   "rank":9,
-                  "norm":74
+                  "norm":75
                 },
                 "RB":{
-                  "pts":3130.6,
+                  "pts":3151.5,
+                  "rank":7,
+                  "norm":87
+                },
+                "WR":{
+                  "pts":3360.0,
+                  "rank":4,
+                  "norm":85
+                },
+                "TE":{
+                  "pts":671.9,
+                  "rank":9,
+                  "norm":63
+                },
+                "K":{
+                  "pts":736.6,
                   "rank":7,
                   "norm":86
                 },
-                "WR":{
-                  "pts":3328.1,
-                  "rank":4,
-                  "norm":84
-                },
-                "TE":{
-                  "pts":670.8,
-                  "rank":9,
-                  "norm":64
-                },
-                "K":{
-                  "pts":727.4,
-                  "rank":7,
-                  "norm":85
-                },
                 "DEF":{
-                  "pts":737.2,
+                  "pts":743.8,
                   "rank":8,
-                  "norm":77
+                  "norm":78
                 }
               },
               "2026":{
                 "QB":{
-                  "pts":299.0,
+                  "pts":315.6,
                   "rank":10,
-                  "norm":72
+                  "norm":76
                 },
                 "RB":{
-                  "pts":468.5,
-                  "rank":10,
-                  "norm":63
+                  "pts":489.4,
+                  "rank":8,
+                  "norm":65
                 },
                 "WR":{
-                  "pts":605.2,
+                  "pts":637.1,
                   "rank":2,
-                  "norm":91
+                  "norm":95
                 },
                 "TE":{
-                  "pts":86.7,
+                  "pts":87.8,
                   "rank":10,
-                  "norm":46
+                  "norm":45
                 },
                 "K":{
-                  "pts":145.3,
-                  "rank":3,
-                  "norm":99
+                  "pts":154.5,
+                  "rank":1,
+                  "norm":100
                 },
                 "DEF":{
-                  "pts":137.0,
-                  "rank":7,
-                  "norm":75
+                  "pts":143.5,
+                  "rank":5,
+                  "norm":78
                 }
               },
               "2025":{
@@ -22848,98 +23032,98 @@
             "data":{
               "avg":{
                 "QB":{
-                  "pts":8.5,
-                  "rank":14,
-                  "norm":32
-                },
-                "RB":{
-                  "pts":27.2,
+                  "pts":14.1,
                   "rank":12,
-                  "norm":57
-                },
-                "WR":{
-                  "pts":31.8,
-                  "rank":11,
                   "norm":53
                 },
+                "RB":{
+                  "pts":34.2,
+                  "rank":9,
+                  "norm":71
+                },
+                "WR":{
+                  "pts":42.4,
+                  "rank":6,
+                  "norm":70
+                },
                 "TE":{
-                  "pts":5.6,
-                  "rank":14,
-                  "norm":36
+                  "pts":6.0,
+                  "rank":12,
+                  "norm":39
                 },
                 "K":{
-                  "pts":8.0,
-                  "rank":9,
-                  "norm":67
+                  "pts":11.1,
+                  "rank":3,
+                  "norm":93
                 },
                 "DEF":{
-                  "pts":5.3,
-                  "rank":12,
-                  "norm":33
+                  "pts":7.5,
+                  "rank":10,
+                  "norm":47
                 }
               },
               "all":{
                 "QB":{
-                  "pts":25.6,
-                  "rank":12,
-                  "norm":9
+                  "pts":42.2,
+                  "rank":11,
+                  "norm":13
                 },
                 "RB":{
-                  "pts":81.8,
-                  "rank":11,
-                  "norm":20
-                },
-                "WR":{
-                  "pts":95.4,
-                  "rank":11,
+                  "pts":102.7,
+                  "rank":8,
                   "norm":22
                 },
+                "WR":{
+                  "pts":127.3,
+                  "rank":11,
+                  "norm":28
+                },
                 "TE":{
-                  "pts":16.9,
+                  "pts":18.1,
                   "rank":12,
-                  "norm":16
+                  "norm":17
                 },
                 "K":{
-                  "pts":24.0,
+                  "pts":33.2,
                   "rank":10,
-                  "norm":24
+                  "norm":31
                 },
                 "DEF":{
-                  "pts":16.0,
-                  "rank":12,
-                  "norm":15
+                  "pts":22.5,
+                  "rank":11,
+                  "norm":21
                 }
               },
               "2026":{
                 "QB":{
-                  "pts":0.0,
-                  "rank":1,
-                  "norm":0
+                  "pts":16.6,
+                  "rank":2,
+                  "norm":45
                 },
                 "RB":{
-                  "pts":0.0,
-                  "rank":2,
-                  "norm":0
+                  "pts":20.9,
+                  "rank":4,
+                  "norm":41
                 },
                 "WR":{
-                  "pts":3.0,
+                  "pts":35.0,
                   "rank":2,
-                  "norm":39
+                  "norm":52
                 },
                 "TE":{
-                  "pts":0.0,
-                  "rank":1,
-                  "norm":0
+                  "pts":1.1,
+                  "rank":4,
+                  "norm":10
                 },
                 "K":{
-                  "pts":0.0,
-                  "rank":1,
-                  "norm":0
+                  "pts":9.2,
+                  "rank":2,
+                  "norm":64
                 },
                 "DEF":{
-                  "pts":0.0,
-                  "rank":1,
-                  "norm":0
+                  "pts":6.5,
+                  "rank":2,
+                  "norm":60
                 }
               },
               "2021":{
@@ -23027,7 +23211,7 @@
     "Week 12 Waiver":3,
     "Week 13 Waiver":4,
     "Week 14 Waiver":2,
-    "INJURY_COUNT":2,
+    "INJURY_COUNT":3,
     "DISPLAY_WEEK_LABEL":"Woche 14"
   },
   {
@@ -24498,7 +24682,7 @@
       "outcome":"Sieg"
     },
     "THIS_WEEK_OPPONENT":"BurrowButker and the Boys",
-    "THIS_WEEK_WIN_PROB":55.5,
+    "THIS_WEEK_WIN_PROB":58.1,
     "POWER RANK":6,
     "Power Rank Score":6.05,
     "LAST_WEEK_POWER_RANK":10,
@@ -24508,7 +24692,7 @@
     "WR Strength Rank":6,
     "TE Strength Rank":9,
     "K Strength Rank":2,
-    "Bench Strength Rank":4,
+    "Bench Strength Rank":5,
     "TREND Rank":1,
     "Average Points Rank":9,
     "TEAM_STATS":{
@@ -24692,9 +24876,9 @@
             "is_champion":false
           },
           {
-            "name":"Brock Purdy",
-            "points":219.3,
-            "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/8183.jpg",
+            "name":"Jordan Love",
+            "points":250.0,
+            "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/6804.jpg",
             "is_champion":false
           }
         ],
@@ -24721,7 +24905,7 @@
         "DEF":[
           {
             "name":"Seattle Seahawks",
-            "points":163.2,
+            "points":172.0,
             "image_url":"https:\/\/sleepercdn.com\/images\/team_logos\/nfl\/sea.png",
             "is_champion":true
           },
@@ -24790,9 +24974,9 @@
             "is_champion":false
           },
           {
-            "name":"Leonard Fournette",
-            "points":204.4,
-            "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/3969.jpg",
+            "name":"Chuba Hubbard",
+            "points":210.8,
+            "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/7594.jpg",
             "is_champion":true
           }
         ],
@@ -24933,7 +25117,7 @@
       "all_time_points_rank":3,
       "avg_placement_rank":6,
       "high_week_rank":1,
-      "low_week_rank":10,
+      "low_week_rank":5,
       "high_player_week_rank":11,
       "starter_points_by_position":{
         "phases":{
@@ -24960,7 +25144,7 @@
                 },
                 "WR":{
                   "pts":33.9,
-                  "rank":13,
+                  "rank":12,
                   "norm":65
                 },
                 "TE":{
@@ -24988,7 +25172,7 @@
                 "RB":{
                   "pts":3578.8,
                   "rank":3,
-                  "norm":99
+                  "norm":98
                 },
                 "WR":{
                   "pts":3019.1,
@@ -24998,49 +25182,49 @@
                 "TE":{
                   "pts":872.8,
                   "rank":4,
-                  "norm":83
+                  "norm":82
                 },
                 "K":{
                   "pts":758.1,
                   "rank":4,
-                  "norm":89
+                  "norm":88
                 },
                 "DEF":{
                   "pts":805.2,
                   "rank":4,
-                  "norm":85
+                  "norm":84
                 }
               },
               "2026":{
                 "QB":{
                   "pts":349.8,
-                  "rank":4,
+                  "rank":6,
                   "norm":84
                 },
                 "RB":{
                   "pts":488.5,
-                  "rank":8,
-                  "norm":66
+                  "rank":9,
+                  "norm":65
                 },
                 "WR":{
                   "pts":452.5,
-                  "rank":8,
+                  "rank":9,
                   "norm":68
                 },
                 "TE":{
                   "pts":110.1,
                   "rank":8,
-                  "norm":59
+                  "norm":57
                 },
                 "K":{
                   "pts":129.8,
                   "rank":7,
-                  "norm":88
+                  "norm":84
                 },
                 "DEF":{
                   "pts":149.5,
                   "rank":2,
-                  "norm":82
+                  "norm":81
                 }
               },
               "2025":{
@@ -25499,11 +25683,11 @@
                 "TE":{
                   "pts":10.6,
                   "rank":6,
-                  "norm":67
+                  "norm":69
                 },
                 "K":{
                   "pts":7.4,
-                  "rank":11,
+                  "rank":12,
                   "norm":62
                 },
                 "DEF":{
@@ -25516,32 +25700,32 @@
                 "QB":{
                   "pts":179.4,
                   "rank":3,
-                  "norm":64
+                  "norm":57
                 },
                 "RB":{
                   "pts":334.0,
                   "rank":4,
-                  "norm":80
+                  "norm":73
                 },
                 "WR":{
                   "pts":132.4,
-                  "rank":9,
-                  "norm":30
+                  "rank":10,
+                  "norm":29
                 },
                 "TE":{
                   "pts":84.8,
-                  "rank":2,
+                  "rank":4,
                   "norm":80
                 },
                 "K":{
                   "pts":59.2,
-                  "rank":5,
-                  "norm":59
+                  "rank":6,
+                  "norm":55
                 },
                 "DEF":{
                   "pts":91.5,
                   "rank":2,
-                  "norm":85
+                  "norm":84
                 }
               },
               "2025":{
@@ -25693,7 +25877,7 @@
     "Week 12 Waiver":5,
     "Week 13 Waiver":4,
     "Week 14 Waiver":2,
-    "INJURY_COUNT":2,
+    "INJURY_COUNT":3,
     "DISPLAY_WEEK_LABEL":"Woche 14"
   },
   {
@@ -25753,94 +25937,6 @@
       }
     },
     "QB":[
-      {
-        "name":"Kirk Cousins",
-        "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/1166.jpg",
-        "total_pts":244.5,
-        "games":14,
-        "ppg":17.5,
-        "week_log":[
-          {
-            "week":1,
-            "status":"gp",
-            "pts":15.8
-          },
-          {
-            "week":2,
-            "status":"gp",
-            "pts":21.22
-          },
-          {
-            "week":3,
-            "status":"gp",
-            "pts":22.22
-          },
-          {
-            "week":4,
-            "status":"gp",
-            "pts":23.6
-          },
-          {
-            "week":5,
-            "status":"gp",
-            "pts":13.72
-          },
-          {
-            "week":6,
-            "status":"gp",
-            "pts":19.52
-          },
-          {
-            "week":7,
-            "status":"gp",
-            "pts":20.4
-          },
-          {
-            "week":8,
-            "status":"gp",
-            "pts":28.18
-          },
-          {
-            "week":9,
-            "status":"gp",
-            "pts":15.64
-          },
-          {
-            "week":10,
-            "status":"gp",
-            "pts":16.38
-          },
-          {
-            "week":11,
-            "status":"gp",
-            "pts":8.4
-          },
-          {
-            "week":12,
-            "status":"gp",
-            "pts":10.24
-          },
-          {
-            "week":13,
-            "status":"gp",
-            "pts":22.68
-          },
-          {
-            "week":14,
-            "status":"gp",
-            "pts":6.54
-          }
-        ],
-        "comp":320,
-        "att":493,
-        "pass_yd":3616,
-        "rush_yd":19,
-        "td":27,
-        "my_guy":false,
-        "my_guy_seasons":1,
-        "in_bank":false,
-        "in_strength":false
-      },
       {
         "name":"Baker Mayfield",
         "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/4892.jpg",
@@ -26303,6 +26399,88 @@
         "my_guy_seasons":1,
         "in_bank":false,
         "in_strength":true
+      },
+      {
+        "name":"Konata Mumpfield",
+        "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/12718.jpg",
+        "total_pts":58.2,
+        "games":13,
+        "ppg":4.5,
+        "week_log":[
+          {
+            "week":1,
+            "status":"gp",
+            "pts":0
+          },
+          {
+            "week":2,
+            "status":"gp",
+            "pts":1.7
+          },
+          {
+            "week":3,
+            "status":"gp",
+            "pts":17.3
+          },
+          {
+            "week":4,
+            "status":"gp",
+            "pts":1.2
+          },
+          {
+            "week":5,
+            "status":"gp",
+            "pts":0
+          },
+          {
+            "week":6,
+            "status":"gp",
+            "pts":2.5
+          },
+          {
+            "week":7,
+            "status":"gp",
+            "pts":2.0
+          },
+          {
+            "week":8,
+            "status":"gp",
+            "pts":0
+          },
+          {
+            "week":9,
+            "status":"gp",
+            "pts":3.0
+          },
+          {
+            "week":10,
+            "status":"gp",
+            "pts":9.6
+          },
+          {
+            "week":12,
+            "status":"gp",
+            "pts":8.9
+          },
+          {
+            "week":13,
+            "status":"gp",
+            "pts":4.8
+          },
+          {
+            "week":14,
+            "status":"gp",
+            "pts":7.2
+          }
+        ],
+        "targets":43,
+        "catches":26,
+        "yd":392,
+        "td":1,
+        "my_guy":false,
+        "my_guy_seasons":1,
+        "in_bank":false,
+        "in_strength":false
       },
       {
         "name":"Josh Cameron",
@@ -27133,7 +27311,7 @@
       "outcome":"Niederlage"
     },
     "THIS_WEEK_OPPONENT":"Two Daddies One Bride ",
-    "THIS_WEEK_WIN_PROB":62.6,
+    "THIS_WEEK_WIN_PROB":59.7,
     "POWER RANK":2,
     "Power Rank Score":4.5,
     "LAST_WEEK_POWER_RANK":1,
@@ -27142,7 +27320,7 @@
     "RB Strength Rank":4,
     "WR Strength Rank":9,
     "TE Strength Rank":3,
-    "K Strength Rank":6,
+    "K Strength Rank":5,
     "Bench Strength Rank":11,
     "TREND Rank":7,
     "Average Points Rank":2,
@@ -27165,12 +27343,6 @@
       }
     },
     "BADGES":[
-      {
-        "icon":"homer",
-        "label":"MIN-Homer",
-        "description":"3 Spieler von MIN im Kader - eindeutig ein Fan.",
-        "image_url":"https:\/\/sleepercdn.com\/images\/team_logos\/nfl\/min.png"
-      },
       {
         "icon":"homer",
         "label":"JAX-Homer",
@@ -27321,7 +27493,7 @@
           },
           {
             "name":"Will Reichard",
-            "points":147.9,
+            "points":155.8,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/11792.jpg",
             "is_champion":false
           },
@@ -27341,7 +27513,7 @@
           },
           {
             "name":"Houston Texans",
-            "points":105.2,
+            "points":111.8,
             "image_url":"https:\/\/sleepercdn.com\/images\/team_logos\/nfl\/hou.png",
             "is_champion":false
           },
@@ -27361,7 +27533,7 @@
           },
           {
             "name":"Isaiah Likely",
-            "points":173.0,
+            "points":176.3,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/8131.jpg",
             "is_champion":false
           },
@@ -27404,9 +27576,9 @@
             "is_champion":false
           },
           {
-            "name":"Christian McCaffrey",
-            "points":209.3,
-            "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/4034.jpg",
+            "name":"Bhayshul Tuten",
+            "points":214.6,
+            "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/12490.jpg",
             "is_champion":false
           }
         ],
@@ -27449,11 +27621,11 @@
           }
         ]
       },
-      "waiver_moves":139,
+      "waiver_moves":140,
       "waiver_moves_by_season":[
         {
           "season":"2026",
-          "count":36
+          "count":37
         },
         {
           "season":"2025",
@@ -27507,9 +27679,9 @@
         "week":10
       },
       "low_week":{
-        "points":25.95,
-        "season":"2026",
-        "week":15
+        "points":64.9,
+        "season":"2023",
+        "week":9
       },
       "high_player_week":{
         "points":45.3,
@@ -27549,98 +27721,98 @@
             "data":{
               "avg":{
                 "QB":{
-                  "pts":21.0,
+                  "pts":21.1,
                   "rank":8,
-                  "norm":80
+                  "norm":81
                 },
                 "RB":{
-                  "pts":38.1,
+                  "pts":38.3,
                   "rank":4,
-                  "norm":93
+                  "norm":94
                 },
                 "WR":{
-                  "pts":34.0,
-                  "rank":12,
-                  "norm":65
+                  "pts":35.2,
+                  "rank":10,
+                  "norm":68
                 },
                 "TE":{
-                  "pts":10.6,
+                  "pts":10.7,
                   "rank":3,
                   "norm":87
                 },
                 "K":{
-                  "pts":9.2,
+                  "pts":9.4,
                   "rank":3,
-                  "norm":96
+                  "norm":97
                 },
                 "DEF":{
-                  "pts":7.4,
-                  "rank":14,
-                  "norm":71
+                  "pts":7.6,
+                  "rank":13,
+                  "norm":73
                 }
               },
               "all":{
                 "QB":{
-                  "pts":1238.8,
+                  "pts":1246.4,
                   "rank":10,
                   "norm":58
                 },
                 "RB":{
-                  "pts":2247.6,
+                  "pts":2261.5,
                   "rank":10,
                   "norm":62
                 },
                 "WR":{
-                  "pts":2008.3,
+                  "pts":2075.0,
                   "rank":10,
-                  "norm":51
+                  "norm":53
                 },
                 "TE":{
-                  "pts":627.7,
+                  "pts":630.9,
                   "rank":10,
-                  "norm":60
+                  "norm":59
                 },
                 "K":{
-                  "pts":544.4,
+                  "pts":552.3,
                   "rank":10,
                   "norm":64
                 },
                 "DEF":{
-                  "pts":436.8,
+                  "pts":447.5,
                   "rank":10,
-                  "norm":46
+                  "norm":47
                 }
               },
               "2026":{
                 "QB":{
-                  "pts":314.9,
+                  "pts":322.5,
                   "rank":9,
-                  "norm":76
+                  "norm":77
                 },
                 "RB":{
-                  "pts":740.5,
+                  "pts":754.4,
                   "rank":1,
                   "norm":100
                 },
                 "WR":{
-                  "pts":418.5,
-                  "rank":10,
-                  "norm":63
+                  "pts":485.2,
+                  "rank":8,
+                  "norm":73
                 },
                 "TE":{
-                  "pts":186.6,
-                  "rank":1,
-                  "norm":100
+                  "pts":189.8,
+                  "rank":2,
+                  "norm":98
                 },
                 "K":{
-                  "pts":146.2,
+                  "pts":154.1,
                   "rank":2,
-                  "norm":99
+                  "norm":100
                 },
                 "DEF":{
-                  "pts":123.5,
+                  "pts":134.2,
                   "rank":8,
-                  "norm":67
+                  "norm":73
                 }
               },
               "2025":{
@@ -27951,98 +28123,98 @@
             "data":{
               "avg":{
                 "QB":{
-                  "pts":21.5,
-                  "rank":8,
-                  "norm":80
+                  "pts":24.0,
+                  "rank":4,
+                  "norm":90
                 },
                 "RB":{
-                  "pts":23.4,
-                  "rank":13,
-                  "norm":49
+                  "pts":28.0,
+                  "rank":12,
+                  "norm":58
                 },
                 "WR":{
-                  "pts":29.4,
-                  "rank":13,
-                  "norm":49
+                  "pts":51.7,
+                  "rank":4,
+                  "norm":85
                 },
                 "TE":{
-                  "pts":12.7,
-                  "rank":4,
-                  "norm":80
+                  "pts":13.8,
+                  "rank":3,
+                  "norm":89
                 },
                 "K":{
-                  "pts":7.3,
-                  "rank":12,
-                  "norm":61
+                  "pts":9.9,
+                  "rank":5,
+                  "norm":83
                 },
                 "DEF":{
-                  "pts":4.0,
-                  "rank":13,
-                  "norm":25
+                  "pts":7.6,
+                  "rank":9,
+                  "norm":47
                 }
               },
               "all":{
                 "QB":{
-                  "pts":64.5,
-                  "rank":10,
+                  "pts":72.1,
+                  "rank":9,
                   "norm":23
                 },
                 "RB":{
-                  "pts":70.2,
+                  "pts":84.1,
                   "rank":12,
-                  "norm":17
+                  "norm":18
                 },
                 "WR":{
-                  "pts":88.3,
-                  "rank":12,
-                  "norm":20
+                  "pts":155.1,
+                  "rank":9,
+                  "norm":34
                 },
                 "TE":{
-                  "pts":38.1,
-                  "rank":8,
-                  "norm":36
+                  "pts":41.3,
+                  "rank":7,
+                  "norm":39
                 },
                 "K":{
-                  "pts":21.8,
+                  "pts":29.7,
                   "rank":11,
-                  "norm":22
+                  "norm":28
                 },
                 "DEF":{
-                  "pts":12.0,
-                  "rank":13,
-                  "norm":11
+                  "pts":22.8,
+                  "rank":10,
+                  "norm":21
                 }
               },
               "2026":{
                 "QB":{
-                  "pts":0.0,
-                  "rank":1,
-                  "norm":0
+                  "pts":7.6,
+                  "rank":3,
+                  "norm":21
                 },
                 "RB":{
-                  "pts":25.9,
+                  "pts":39.9,
+                  "rank":3,
+                  "norm":78
+                },
+                "WR":{
+                  "pts":66.7,
                   "rank":1,
                   "norm":100
                 },
-                "WR":{
-                  "pts":0.0,
-                  "rank":3,
-                  "norm":0
-                },
                 "TE":{
-                  "pts":0.0,
-                  "rank":1,
-                  "norm":0
+                  "pts":3.2,
+                  "rank":3,
+                  "norm":31
                 },
                 "K":{
-                  "pts":0.0,
-                  "rank":1,
-                  "norm":0
+                  "pts":7.9,
+                  "rank":3,
+                  "norm":55
                 },
                 "DEF":{
-                  "pts":0.0,
+                  "pts":10.8,
                   "rank":1,
-                  "norm":0
+                  "norm":100
                 }
               },
               "2025":{
@@ -28149,7 +28321,7 @@
     "RB Strength":81,
     "WR Strength":73,
     "TE Strength":83,
-    "K Strength":96,
+    "K Strength":87,
     "QB Strength Count":1,
     "RB Strength Count":3,
     "WR Strength Count":3,
@@ -29217,84 +29389,84 @@
     ],
     "K":[
       {
-        "name":"Cam Little",
-        "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/11786.jpg",
-        "total_pts":135.0,
+        "name":"Evan McPherson",
+        "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/7839.jpg",
+        "total_pts":122.0,
         "games":13,
-        "ppg":10.4,
+        "ppg":9.4,
         "week_log":[
           {
             "week":1,
             "status":"gp",
-            "pts":12.0
+            "pts":19.0
           },
           {
             "week":2,
             "status":"gp",
-            "pts":7.0
+            "pts":12.0
           },
           {
             "week":3,
             "status":"gp",
-            "pts":4.0
+            "pts":11.0
           },
           {
             "week":4,
             "status":"gp",
-            "pts":14.0
+            "pts":5.0
           },
           {
             "week":5,
             "status":"gp",
-            "pts":8.0
+            "pts":7.0
           },
           {
-            "week":6,
+            "week":7,
             "status":"gp",
-            "pts":9.0
+            "pts":5.0
           },
           {
             "week":8,
             "status":"gp",
-            "pts":6.0
+            "pts":5.0
           },
           {
             "week":9,
             "status":"gp",
-            "pts":17.0
+            "pts":13.0
           },
           {
             "week":10,
             "status":"gp",
-            "pts":19.0
+            "pts":7.0
           },
           {
             "week":11,
             "status":"gp",
-            "pts":13.0
+            "pts":10.0
           },
           {
             "week":12,
             "status":"gp",
-            "pts":15.0
+            "pts":8.0
           },
           {
             "week":13,
             "status":"gp",
-            "pts":2.0
+            "pts":4.0
           },
           {
             "week":14,
             "status":"gp",
-            "pts":9.0
+            "pts":16.0
           }
         ],
-        "fgm":28,
-        "fga":30,
-        "xpm":36,
-        "xpa":38,
+        "fgm":21,
+        "fga":22,
+        "xpm":40,
+        "xpa":41,
         "my_guy":false,
-        "my_guy_seasons":1,
+        "my_guy_seasons":2,
         "in_bank":false,
         "in_strength":true
       }
@@ -29482,7 +29654,7 @@
     "RB Strength Rank":6,
     "WR Strength Rank":8,
     "TE Strength Rank":4,
-    "K Strength Rank":3,
+    "K Strength Rank":7,
     "Bench Strength Rank":1,
     "TREND Rank":2,
     "Average Points Rank":1,
@@ -29607,15 +29779,15 @@
           "is_champion":false
         },
         {
-          "name":"Patrick Mahomes",
-          "points":357.8,
-          "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/4046.jpg",
+          "name":"Tee Higgins",
+          "points":365.5,
+          "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/6801.jpg",
           "is_champion":false
         },
         {
-          "name":"Tee Higgins",
-          "points":346.2,
-          "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/6801.jpg",
+          "name":"Patrick Mahomes",
+          "points":357.8,
+          "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/4046.jpg",
           "is_champion":false
         },
         {
@@ -29701,7 +29873,7 @@
           },
           {
             "name":"T.J. Hockenson",
-            "points":155.0,
+            "points":167.5,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/5844.jpg",
             "is_champion":false
           },
@@ -29721,19 +29893,19 @@
           },
           {
             "name":"James Cook III",
-            "points":253.0,
+            "points":265.5,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/8138.jpg",
             "is_champion":false
           },
           {
             "name":"Kyren Williams",
-            "points":176.8,
+            "points":190.0,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/8150.jpg",
             "is_champion":false
           },
           {
             "name":"Aaron Jones Sr.",
-            "points":140.9,
+            "points":148.5,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/4199.jpg",
             "is_champion":false
           },
@@ -29753,7 +29925,7 @@
         "WR":[
           {
             "name":"Tee Higgins",
-            "points":346.2,
+            "points":365.5,
             "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/6801.jpg",
             "is_champion":false
           },
@@ -29782,18 +29954,18 @@
             "is_champion":false
           },
           {
-            "name":"Khalil Shakir",
-            "points":136.4,
-            "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/8134.jpg",
+            "name":"DJ Moore",
+            "points":144.8,
+            "image_url":"https:\/\/sleepercdn.com\/content\/nfl\/players\/4983.jpg",
             "is_champion":false
           }
         ]
       },
-      "waiver_moves":45,
+      "waiver_moves":46,
       "waiver_moves_by_season":[
         {
           "season":"2026",
-          "count":21
+          "count":22
         },
         {
           "season":"2025",
@@ -29824,9 +29996,9 @@
         "week":7
       },
       "low_week":{
-        "points":43.23,
-        "season":"2026",
-        "week":15
+        "points":55.77,
+        "season":"2025",
+        "week":17
       },
       "high_player_week":{
         "points":51.9,
@@ -29852,7 +30024,7 @@
       "all_time_points_rank":12,
       "avg_placement_rank":12,
       "high_week_rank":12,
-      "low_week_rank":7,
+      "low_week_rank":2,
       "high_player_week_rank":5,
       "starter_points_by_position":{
         "phases":{
@@ -29919,7 +30091,7 @@
                 "K":{
                   "pts":414.5,
                   "rank":11,
-                  "norm":49
+                  "norm":48
                 },
                 "DEF":{
                   "pts":389.8,
@@ -29936,7 +30108,7 @@
                 "RB":{
                   "pts":525.6,
                   "rank":5,
-                  "norm":71
+                  "norm":70
                 },
                 "WR":{
                   "pts":575.7,
@@ -29946,17 +30118,17 @@
                 "TE":{
                   "pts":177.0,
                   "rank":3,
-                  "norm":95
+                  "norm":92
                 },
                 "K":{
                   "pts":147.0,
-                  "rank":1,
-                  "norm":100
+                  "rank":4,
+                  "norm":95
                 },
                 "DEF":{
                   "pts":142.5,
-                  "rank":4,
-                  "norm":78
+                  "rank":6,
+                  "norm":77
                 }
               },
               "2025":{
@@ -30207,18 +30379,18 @@
                 },
                 "RB":{
                   "pts":29.3,
-                  "rank":9,
+                  "rank":10,
                   "norm":61
                 },
                 "WR":{
                   "pts":38.4,
-                  "rank":6,
+                  "rank":8,
                   "norm":63
                 },
                 "TE":{
                   "pts":15.4,
-                  "rank":2,
-                  "norm":97
+                  "rank":1,
+                  "norm":100
                 },
                 "K":{
                   "pts":2.5,
@@ -30234,13 +30406,13 @@
               "all":{
                 "QB":{
                   "pts":33.7,
-                  "rank":11,
-                  "norm":12
+                  "rank":12,
+                  "norm":11
                 },
                 "RB":{
                   "pts":58.7,
                   "rank":13,
-                  "norm":14
+                  "norm":13
                 },
                 "WR":{
                   "pts":76.8,
